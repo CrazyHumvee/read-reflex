@@ -1,1 +1,146 @@
-# Fresh oral assessment passages
+# Fresh oral assessment passages. Never used for practice.
+# Header: === band N | topic | Title
+# No numerals. At least 170 words each so a one-minute read rarely reaches the end.
+# Questions start with "?": prompt | correct | wrong | wrong | wrong | type
+
+=== band 1 | hockey | The Broken Stick
+Nate was the last one off the bus for the big game. He grabbed his bag and his stick and ran into the rink. The air was cold, and he could see his breath. His team was already on the ice for warm up.
+
+He laced his skates as fast as he could. Then he jumped onto the ice and took a hard shot at the net. There was a loud crack. His stick had snapped in half, right above the blade. Nate stared at the two pieces in his gloves.
+
+The game would start in five minutes. Nate did not have a spare stick. His face went red, and his stomach felt tight. He skated to the bench and told his coach what had happened.
+
+The coach did not get mad. She looked down the bench and called out to a tall player named Owen. Owen always brought two sticks, just in case. He handed one over the boards with a grin. It was a little long, but Nate did not care.
+
+In the second period, Nate used that stick to score his first goal of the year. After the game, he gave the stick back and thanked Owen. The next day, he bought a spare of his own.
+? What happened to Nate's stick? | It snapped | He left it on the bus | Someone took it by mistake | It was too short for him | detail
+? Who gave Nate a stick? | Owen, a teammate | His coach | The goalie on the other team | A worker at the rink | detail
+? What did Nate learn from this game? | To bring a spare stick | To get to games late | Never to shoot hard in warm up | To skate slowly | inference
+
+=== band 1 | football | Rain Game
+It rained all day on Saturday. By the time the game started, the field was soft and muddy. Puddles sat in the end zones. The coaches checked the field and said the game would still go on.
+
+Jada played running back. She liked to cut left and right to get past players. But in the mud, her cleats slipped every time she tried to turn. On her first run, she fell before she even reached the line.
+
+At the side of the field, her coach waved her over. "In the rain, don't try to dance," he said. "Run straight and low, and keep the ball tight to your chest."
+
+On the next play, Jada took the hand off and ran right up the middle. She kept her head down and her knees high. Mud flew up behind her. She did not try to cut, and she did not slip. She ran for a big gain before two players pulled her down.
+
+By the end of the game, every player was brown from head to toe. Nobody could tell the teams apart. Jada's team won by one field goal. On the bus ride home, she was still picking mud out of her ears.
+? Why did Jada keep slipping at first? | She tried to turn in the mud | Her cleats were too big for her feet | She was running much too slowly | Her coach told her to fall down | cause
+? What did her coach tell her to do? | Run straight and low | Run out to the sideline | Throw the ball away | Stop at the line | instruction
+? How did the game end? | Jada's team won | The game was called off because of rain | The other team won by one field goal | It ended in a tie | detail
+
+=== band 1 | skiing | The Chair Lift
+Ella stood in line for the chair lift with her dad. It was her first time riding one. She watched the chairs swing around the big wheel and scoop up the people in front of her. They moved faster than she had thought they would.
+
+"Look back over your shoulder," her dad said. "When the chair comes, just sit down. It will push you along."
+
+Ella held her poles in one hand. She looked back, and the chair came toward her. She sat down hard, and the chair lifted her off the snow. Her skis hung in the air. Her dad pulled the safety bar down over their laps.
+
+The ride was quiet. Pine trees went past below them. A big black bird sat on top of a tree and watched them. Ella could see skiers far below making turns down the hill.
+
+Near the top, a sign said to lift the bar. Ella's dad pushed it up. "Stand up and ski down the little ramp," he said. "Then move out of the way." Ella stood up, and the chair gave her a small push. She slid down the ramp and stopped at the bottom. She had done it.
+? What did Ella's dad tell her to do when the chair came? | Sit down | Jump on | Grab the safety bar first | Close her eyes | instruction
+? What did they do when the sign said to lift the bar? | Pushed the bar up | Pulled the bar down over their laps | Took off their skis | Waved to the skiers below | sequence
+? How did Ella feel at the end? | Proud | Angry at her dad for making her ride | Scared to ski down the hill | Bored of the long ride | inference
+
+=== band 1 | e-bikes | Flat Tire on the Trail
+Kai and his friend Ben rode their e-bikes on the river trail every Sunday. The trail was mostly flat, with a few short hills. They could ride for an hour and still have lots of battery left.
+
+This Sunday, they were halfway along the trail when Kai heard a soft hiss. His back tire was going flat. He stopped and looked down. A small thorn was stuck in the rubber.
+
+Kai had a pump, but he did not have a patch kit. Ben did not have one either. They were a long way from home. Kai tried to pump up the tire, but the air leaked out again in less than a minute.
+
+Ben had an idea. He looked at the map on his phone. There was a bike shop only a short walk away, at the next bridge. Kai walked his bike while Ben rode slowly beside him.
+
+At the shop, a woman pulled out the thorn and put in a new tube. It took her about ten minutes. She also sold Kai a small patch kit that fit under his seat. "Now you will be ready next time," she said. Kai paid, thanked her, and they finished the ride before dinner.
+? What made Kai's tire go flat? | A thorn | A nail from the bridge | Broken glass on the trail | Riding too fast on the hills | cause
+? Why couldn't Kai fix the tire on the trail? | He had no patch kit | He had no pump | His phone was dead | It was getting dark | detail
+? What did Kai buy at the shop? | A patch kit | A new bike with a bigger battery | A new pump | A map of the river trail | detail
+
+=== band 1 | sandbox | The Lost Base
+Mia and her cousin Leo shared a world in their favourite building game. They built a base on top of a hill, next to a big oak tree. It had a farm, a chest room, and a tall tower made of stone.
+
+One day, Mia went out to find iron. She walked a long way through a dark forest. When she was done, she turned around to go home. But every tree looked the same. She could not find the hill or the tower.
+
+Mia did not have a map. The sun was going down. She knew she could not wander around in the dark for long. She sent a message to Leo. "I'm lost," she typed. "Help!"
+
+Leo had a plan. He climbed to the top of the tower and placed torches all around the edge. Then he lit a big fire on the roof. "Look for the fire," he typed back.
+
+Mia climbed a tall tree to see over the forest. Far away, she could see a small orange light on top of a hill. She jumped down and walked toward it. Ten minutes later, she was home. That night, the two of them built a map table in the base.
+? Why did Mia get lost? | Every tree looked the same | She fell into a deep cave | Leo moved the base to a new hill | Her game froze | cause
+? How did Leo help her find the way? | He lit a fire | He drew her a map of the forest | He came to get her | He gave her a compass | detail
+? What did they build at the end? | A map table | A new stone tower next to the oak | A bridge | A bigger farm | sequence
+
+=== band 1 | creatures | The Shy Creature
+In the game, Zoe could catch creatures and train them. She had a team of six. Her favourite was a small blue lizard that could breathe bubbles. But there was one creature she had never been able to catch.
+
+It was a white fox with three tails. It lived in the snowy part of the map. Every time Zoe got close, the fox ran away and hid behind the rocks. Zoe tried running at it. She tried sneaking. Nothing worked.
+
+She looked at the guide in the game menu. The guide said the fox was shy. It liked to eat red berries, and it only came out when the player stood still for a while.
+
+Zoe picked a big bunch of red berries from the bushes near town. She went back to the snow and put the berries on the ground. Then she crouched behind a tree and did not move. A minute went by. Then two.
+
+At last, the white fox came out from behind the rocks. It sniffed the air and walked to the berries. While it ate, Zoe threw her capture ball. It shook once, then twice, then clicked shut. The shy fox was finally on her team.
+? What did the guide say the fox liked to eat? | Red berries | Fish from the river | Bread from town | Blue flowers | detail
+? What did Zoe have to do to get the fox to come out? | Stay still and wait | Run at it as fast as she could | Call its name | Light a fire | instruction
+? Why had the fox always run away before? | It was shy | It was very hungry | It was hurt from a battle | It was sleeping | cause
+
+=== band 1 | racing | Last Lap
+The go kart track was loud and smelled like gas. Ryan pulled on his helmet and climbed into kart number eight. There were ten karts in the race, and he was starting near the back.
+
+The light turned green, and all the karts jumped forward. Ryan pressed hard on the gas. In the first turn, two karts in front of him bumped wheels and slowed down. Ryan went around them on the inside.
+
+Lap after lap, he moved up. He learned to slow down a little before each turn, then press the gas as soon as he came out of it. That way, he did not slide wide.
+
+On the last lap, he was in second place. The kart in front was blue, and it was fast on the long straight part. But in the tight turns, the blue kart slid wide every time. Ryan waited. He stayed close behind and did not try to pass on the straight.
+
+In the very last turn, the blue kart slid wide again. Ryan cut to the inside and pressed the gas. The two karts crossed the line side by side. The screen showed the result. Ryan had won by less than one second.
+? Where did Ryan start the race? | Near the back | In first place | In the middle of the pack | Off the track | detail
+? How did Ryan get past the blue kart? | On the inside | On the long straight part of the track | By bumping it off the track | When it ran out of gas | detail
+? What did Ryan learn to do in each turn? | Slow down, then speed up | Press the gas as hard as he could the whole way | Stop all the way | Steer to the outside | sequence
+
+=== band 1 | battle royale | Third Place
+Drop day was the best day of the week. Aiden and his two friends jumped out of the plane together in their favourite battle game. They opened their gliders and floated down toward a small farm near the edge of the map.
+
+They landed and looked for gear right away. Aiden found a shield and a pair of boots that made him run faster. His friend Sara found a good scope. They did not see any other squads at the farm, which was lucky.
+
+Then the storm began to close in. A red wall moved across the map, and the safe zone got smaller. Aiden checked the map and saw that the safe zone was far away, past a big lake. "We need to go now," he said.
+
+They ran to the lake and found a boat on the shore. All three jumped in and drove across the water. Behind them, the storm ate up the farm.
+
+In the end, they only placed third. A squad on a hill had a better spot and knocked them out. But Aiden still thought it was a good game. They had not wasted time, and they had beat the storm every single time.
+? What did Aiden find at the farm? | A shield and boots | A boat on the shore of the lake | A scope | Nothing at all | detail
+? Why did they leave the farm? | The storm was closing in | They had already found all of the gear | Another squad landed next to them | The game was over | cause
+? How did they cross the lake? | In a boat | By swimming all the way across | On a bridge | With their gliders | detail
+
+=== band 1 | outdoors | The Fishing Trip
+Before the sun came up, Leah and her grandpa drove to the lake. Fog sat on top of the water like a blanket. Grandpa said that early morning was the best time to fish, because the fish were hungry and the lake was calm.
+
+They pushed the small boat into the water and rowed out near some reeds. Grandpa showed Leah how to put a worm on the hook. She did not like that part, but she did it anyway. Then she cast the line out and watched the red bobber float.
+
+For a long time, nothing happened. Leah got bored and started to talk about school. Grandpa put a finger to his lips. "Fish can hear more than you think," he said softly.
+
+Just then, the bobber went under. Leah grabbed the rod and pulled up. The line went tight, and the rod bent. Grandpa told her to reel in slowly and keep the tip of the rod up.
+
+After what felt like a long time, a fat green fish came up next to the boat. Grandpa scooped it up with a net. Leah held it for a picture, and then they let it go. It swam away fast.
+? Why did they go fishing so early? | Grandpa said it was the best time | The lake closed at noon for swimmers | Leah had school later | They wanted to see the fog | cause
+? Why did Grandpa put a finger to his lips? | Noise scares fish | Leah was singing loudly in the boat | The boat had a leak | He wanted to sleep | inference
+? What did they do with the fish? | Let it go | Cooked it over a fire for lunch | Gave it to a neighbour | Put it in a tank | sequence
+
+=== band 1 | virtual reality | The First Try
+For his birthday, Jordan got a virtual reality headset. It came with a game where you swing a sword to hit blocks that fly at you. Each block had an arrow on it. You had to cut the block in the same direction as the arrow.
+
+Jordan put on the headset and the hand controllers. Right away, the room around him was gone. He was standing on a glowing path in space. Music started, and the first blocks came flying toward him.
+
+He swung too late and missed the first three. Then he swung the wrong way and missed two more. His score was very low. He took the headset off and frowned.
+
+His older sister watched him try again. "You're looking at your hands," she said. "Look at the blocks instead, and listen to the beat. The blocks come on the beat."
+
+Jordan tried it. He looked ahead and tapped his foot to the music. When the beat hit, he swung. This time, the blocks split in half with a bright flash. He still missed some, but his score was more than double.
+
+After an hour, his arms were tired and his shirt was damp. He had beaten the first song on easy. He could not wait to try the next one.
+? How did you have to cut each block? | The way its arrow pointed | As hard as you possibly could swing | With both hands at the same time | Before the music started | instruction
+? What did his sister tell him to do? | Watch the blocks and the beat | Look down at his hands while he swings | Turn the music off | Play on a harder level | instruction
+? How did Jordan's score change after her advice? | It doubled | It stayed the same as before | It went down | It reset to zero | detail

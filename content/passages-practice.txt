@@ -8,7 +8,7 @@ Maya loves the rink most at six in the morning. The ice is smooth and shiny, lik
 Her coach blows the whistle, and the team starts with easy laps. Then they do quick stops and sharp turns. Maya likes the sound her skates make when she stops hard. It sounds like someone tearing paper.
 
 At the end of practice, the coach lines up the pucks for shooting. Maya aims low, just above the ice. The goalie drops to his knees, but the puck slides past his pad. Her team cheers, and Maya grins under her cage. Early practice is hard to wake up for, but it is always worth it.
-? Why does Maya like the rink early in the morning? | The ice is fresh and smooth | The rink is warm | Her friends are there | The snack bar is open | main-idea
+? Why does Maya like the rink early in the morning? | Fresh, smooth ice | The rink is warm early in the morning | Her friends are there | The snack bar is open | main-idea
 ? Where does Maya aim her shot? | Low, just above the ice | High, near the top | At the goalie's mask | Off the boards | detail
 
 === band 1 | sandbox | The First Night
@@ -18,7 +18,7 @@ He ran to the trees and punched out some wood. With the wood, he made a table fo
 
 The sky turned orange, then purple. Leo used the coal and sticks to make torches. He closed the hole behind him with dirt and placed the torches on the walls. Outside, he could hear growls and the clicking of bones. Inside his tiny cave, the torches kept him safe until morning came.
 ? What did Leo need to make torches? | Coal and sticks | Wood and stone | Dirt and sand | Bones and string | detail
-? Why did Leo hide inside the hill? | To stay safe from monsters at night | To find gold | To take a nap | To build a farm | main-idea
+? Why did Leo hide inside the hill? | To stay safe | To find gold deep inside the hill | To take a nap | To build a farm | main-idea
 ? What can you tell about the monsters? | They come out in the dark | They only come in the day | They are friendly | They cannot hear | inference
 
 === band 1 | skiing | Green Run Day
@@ -28,7 +28,7 @@ Sam held his skis in a wedge shape, like a slice of pizza. That kept him slow. W
 
 By lunch, Sam could turn left and right without falling. Jess bought him a hot chocolate in the lodge. "Tomorrow," she said, "we can try the blue run." Sam was not sure he was ready, but he could not wait to find out.
 ? What does a green circle sign mean? | It is the easiest run | The run is closed | It is the fastest run | The lift is broken | detail
-? How did Sam slow down? | He held his skis in a wedge | He sat down | He leaned back | He used his poles | detail
+? How did Sam slow down? | A wedge | He sat down in the snow | He leaned back | He used his poles | detail
 
 === band 1 | e-bikes | The Hill Behind the School
 There is a steep hill behind Ava's school. On her old bike, she always had to get off and push. By the top, her legs burned and her face was red.
@@ -37,7 +37,7 @@ This spring, Ava got an e-bike. It still has pedals, but a small motor helps whe
 
 The first time Ava rode up the hill, she used Eco mode. She still had to work, but she made it to the top without stopping. She checked the screen. The battery was still almost full. Ava smiled and rode home the long way.
 ? Which mode uses the battery the fastest? | Turbo | Eco | Sport | Walk | detail
-? What changed for Ava when she got the e-bike? | She could ride up the hill without stopping | She stopped riding to school | She rode only on flat roads | She never used the pedals | main-idea
+? What changed for Ava when she got the e-bike? | She made it up the hill | She stopped riding her bike to school | She rode only on flat roads | She never used the pedals | main-idea
 
 === band 1 | creatures | The Shy Water Creature
 Nia had been walking by the lake for an hour. Her bag held three empty capture balls and a few snacks. She wanted to find a water creature for her team.
@@ -54,8 +54,8 @@ It rained all morning before Saturday's game. When the teams ran onto the field,
 The ball was slippery too. Jordan was the quarterback. On the first play, the ball slid out of his hand and bounced on the ground. His coach called a time out. "Keep it simple," she said. "Hand the ball off and let the runners carry it."
 
 For the rest of the half, Jordan handed the ball to the running backs. They pushed through the mud a few yards at a time. It was not pretty, but it worked. Late in the game, a runner slipped past two players and scored. Jordan's team won by one touchdown.
-? Why did the coach tell Jordan to hand the ball off? | The wet ball was hard to throw | Jordan was hurt | The runners were faster | The other team was weak | inference
-? How did Jordan's team score late in the game? | A runner slipped past two players | Jordan threw a long pass | They kicked a field goal | The other team fumbled | detail
+? Why did the coach tell Jordan to hand the ball off? | The ball was wet | Jordan was hurt in the first quarter | The runners were faster | The other team was weak | inference
+? How did Jordan's team score late in the game? | A runner slipped through | Jordan threw a long pass to the end zone | They kicked a field goal | The other team fumbled | detail
 
 === band 1 | survival | Building the Shelter
 The game began on a small island. Kai had ten minutes before the first storm. A message at the top of the screen said, "Find shelter before the rain."
@@ -63,8 +63,8 @@ The game began on a small island. Kai had ten minutes before the first storm. A 
 Kai looked around. There were palm trees, rocks, and a broken boat on the beach. He chopped two trees and dragged the logs to the rocks. He leaned the logs against the biggest rock to make a roof. Then he pulled planks off the broken boat to fill the gaps.
 
 Just as he placed the last plank, the sky turned grey. Rain poured down, and the wind howled. Kai's health bar stayed full. Under his little shelter, he was dry. He could hear other players shouting in the chat. Many of them had forgotten to read the message.
-? What did the message tell players to do? | Find shelter before the rain | Chop down every tree | Swim to the boat | Wait for a friend | detail
-? Why did many other players get caught in the storm? | They did not read the message | They had no axe | They were on another island | They wanted to swim | inference
+? What did the message tell players to do? | Find shelter | Chop down every tree on the island | Swim to the boat | Wait for a friend | detail
+? Why did many other players get caught in the storm? | They missed the message | They had no axe to chop wood with | They were on another island | They wanted to swim | inference
 
 === band 1 | vr | Learning to Look Around
 When Omar put on the headset for the first time, he forgot to turn his head. He stared straight ahead at a big stone gate. The game told him to find the lever, but he could not see one anywhere.
@@ -72,8 +72,8 @@ When Omar put on the headset for the first time, he forgot to turn his head. He 
 His friend laughed and said, "Look behind you." Omar turned around and gasped. There was a whole castle behind him, with flags and torches and a lever right next to his hand.
 
 In a headset game, the world is all around you, not just on one screen. Omar learned to look left, right, up, and down. Soon he was finding hidden keys on the ceiling and notes under the tables. He said it felt like being inside the game instead of watching it.
-? Why couldn't Omar find the lever at first? | He was only looking straight ahead | The lever was hidden in a box | The game was broken | It was too dark | main-idea
-? Where was the lever? | Behind Omar, next to his hand | On the stone gate | On the ceiling | Under a table | detail
+? Why couldn't Omar find the lever at first? | He only looked ahead | The lever was hidden inside a locked box | The game was broken | It was too dark | main-idea
+? Where was the lever? | Behind Omar | On the stone gate at the end of the hall | On the ceiling | Under a table | detail
 
 === band 1 | outdoors | The Trail Sign
 Ben and his dad rode their bikes to the park on Sunday. At the start of the trail, there was a large wooden sign. Ben wanted to ride right away, but his dad stopped to read it.
@@ -81,8 +81,8 @@ Ben and his dad rode their bikes to the park on Sunday. At the start of the trai
 The sign said that the lower bridge was closed because the creek had flooded. It said riders should take the upper loop instead. Ben groaned. The upper loop was longer and had more hills.
 
 Halfway around, they came to a lookout. They could see the lower bridge from up there. Water was rushing over the boards, and a big log was stuck against the rails. Ben was glad they had read the sign. Riding into that water could have been very dangerous.
-? Why did they take the upper loop? | The sign said the lower bridge was closed | It was shorter | Ben wanted more hills | Their friends were there | cause
-? What did Ben learn from the trip? | Reading the sign kept them safe | Hills are fun | Bridges are boring | Dad rides slowly | main-idea
+? Why did they take the upper loop? | The lower bridge was closed | It was shorter and had fewer hills | Ben wanted more hills | Their friends were there | cause
+? What did Ben learn from the trip? | The sign kept them safe | Hills are more fun than flat roads | Bridges are boring | Dad rides slowly | main-idea
 
 === band 1 | everyday | The Wrong Bus
 Every day after school, Eli takes bus twelve home. He always sits in the back and plays a game on his phone. He never needs to look up until his stop.
@@ -91,7 +91,7 @@ One Tuesday, a sign on the bus window said, "Route changed today. This bus does 
 
 When the bus turned onto the highway, Eli looked up. Nothing looked familiar. He asked the driver, who pointed at the sign. Eli had to get off at the next stop and call his mom. It took an extra hour to get home. The next day, Eli read every sign on the bus before he sat down.
 ? Why did Eli end up on the wrong route? | He did not read the sign | The driver forgot him | He took the wrong bus number | His phone died | cause
-? What did Eli do the next day? | Read every sign before sitting | Sat in the front | Walked home | Turned off his phone | detail
+? What did Eli do the next day? | Read the signs | Sat in the front row next to the door | Walked home | Turned off his phone | detail
 
 === band 1 | hockey | The Backup Goalie
 Ryan was the backup goalie. He went to every practice, but he almost never played in games. Most nights, he sat at the end of the bench and opened the door for the other players.
@@ -99,8 +99,8 @@ Ryan was the backup goalie. He went to every practice, but he almost never playe
 In the third period of the big game, the starting goalie hurt his knee. The coach looked down the bench. "Ryan," he said. "You're in."
 
 Ryan's hands shook as he skated to the net. The other team rushed toward him right away. He dropped into his stance and watched the puck, not the players. The first shot hit his chest. The second one hit his blocker. When the final buzzer sounded, the score had not changed. His team won, and everybody tapped their sticks for Ryan.
-? Why did Ryan get to play? | The starting goalie was hurt | He asked the coach | The game was already won | It was his turn | cause
-? What helped Ryan stop the shots? | He watched the puck, not the players | He closed his eyes | He left the net | He talked to the shooters | detail
+? Why did Ryan get to play? | The starter was hurt | He asked the coach if he could play | The game was already won | It was his turn | cause
+? What helped Ryan stop the shots? | Watched the puck | He closed his eyes when they shot | He left the net | He talked to the shooters | detail
 
 === band 1 | shooter | Landing Spot
 The plane flew over the island, and the countdown began. Zoe looked at the map. Her squad wanted to land at the big city, where there was lots of loot. But the map also showed a red line. The red line meant the storm would close there first.
@@ -108,8 +108,8 @@ The plane flew over the island, and the countdown began. Zoe looked at the map. 
 Zoe typed a message to her squad. "Storm hits the city first. Land at the farm instead." Her friends agreed.
 
 They landed at the farm and found armour and a few good weapons. Soon, they saw the storm wall sweep across the city. Players there had to run for their lives. Zoe's squad was already safe inside the circle. They made it to the final five, all because Zoe read the map.
-? Why did Zoe pick the farm? | The storm would hit the city first | The farm had more loot | The city was too far | Her friends asked | cause
-? What does the red line on the map show? | Where the storm closes first | Where loot is | Where enemies are | Where the plane flies | detail
+? Why did Zoe pick the farm? | The storm hit there first | The farm had more loot than the city | The city was too far | Her friends asked | cause
+? What does the red line on the map show? | Where the storm closes | Where the best loot is hidden on the map | Where enemies are | Where the plane flies | detail
 
 === band 1 | animals | The Raccoon Problem
 Every night, something knocked over Lucas's trash can. In the morning, garbage was all over the yard. His mom was not happy.
@@ -117,8 +117,8 @@ Every night, something knocked over Lucas's trash can. In the morning, garbage w
 Lucas set up an old phone to record the yard. The next morning, he watched the video. At midnight, a fat raccoon waddled up to the can. It pushed the lid with its little hands until the can tipped over. Then it climbed right in.
 
 Lucas read online that raccoons are clever and can open many lids. The website said to use a strap or a heavy weight to keep the lid closed. That night, Lucas tied the lid down with a bungee cord. In the morning, the can was still standing, and the yard was clean.
-? How did Lucas find out what was tipping the can? | He recorded the yard with a phone | He stayed up all night | A neighbour told him | He found tracks | detail
-? What solved the problem? | Tying the lid down with a cord | Moving the can inside | Buying a bigger can | Scaring the raccoon | main-idea
+? How did Lucas find out what was tipping the can? | A phone recording | He stayed up all night watching the yard | A neighbour told him | He found tracks | detail
+? What solved the problem? | Tying the lid down | Moving the can into the garage every night | Buying a bigger can | Scaring the raccoon | main-idea
 
 === band 2 | shooter | The Silent Squad
 Most squads talk nonstop during a match, but Priya's squad tried something different. For one game, they agreed not to use voice chat at all. They could only use the ping system, which puts small markers on the screen.
@@ -126,9 +126,9 @@ Most squads talk nonstop during a match, but Priya's squad tried something diffe
 At first, it was strange. When Priya spotted an enemy on a rooftop, she placed a red marker on him. A small label popped up: "Enemy spotted." Her teammates turned and saw it right away. When Marco found a medkit, he pinged it, and the label read "Medkit here."
 
 By the end of the match, they realized something surprising. They were paying more attention to the screen than ever before. Instead of shouting, they were reading. They noticed signs, markers, and warnings they usually missed. They did not win, but they finished in second place, their best result all season.
-? What did the squad discover about playing without voice chat? | They paid more attention to text on the screen | They talked more | They lost quickly | They stopped using markers | main-idea
-? How did players share information? | With pings that placed markers and labels | With voice chat | By typing long messages | By waving | detail
-? What does the passage suggest about reading on-screen labels? | It can help a team play better | It slows a team down | It is only for beginners | It is not allowed | inference
+? What did the squad discover about playing without voice chat? | They read the screen more | They talked a lot more on voice chat | They lost quickly | They stopped using markers | main-idea
+? How did players share information? | With pings | With voice chat through their headsets | By typing long messages | By waving | detail
+? What does the passage suggest about reading on-screen labels? | It helps a team | It slows a team down because it takes time | It is only for beginners | It is not allowed | inference
 
 === band 2 | hockey | Reading the Play
 Coach Tran had a strange rule for her team. Before every game, each player had to read the scouting sheet taped to the locker room door. It listed things about the other team, like who shot left-handed and who liked to pass behind the net.
@@ -136,8 +136,8 @@ Coach Tran had a strange rule for her team. Before every game, each player had t
 Some players thought it was a waste of time. Devin usually glanced at it for two seconds and walked away. But before the playoff game, he actually read it. The sheet said that the other team's top scorer always cut to the middle before shooting.
 
 Late in the second period, Devin saw that same player racing down the wing. Instead of chasing him, Devin stepped toward the middle of the ice. Sure enough, the scorer cut inside, and the puck hit Devin's stick. He was off on a breakaway. After the game, Devin told the coach that he would never skip the scouting sheet again.
-? How did Devin stop the top scorer? | He moved to the middle because the sheet warned him | He chased him down the wing | He tripped him | He blocked the net | main-idea
-? What did the scouting sheet say about the top scorer? | He always cut to the middle before shooting | He shot left-handed | He passed behind the net | He was injured | detail
+? How did Devin stop the top scorer? | Moved to the middle | He chased him all the way down the wing | He tripped him | He blocked the net | main-idea
+? What did the scouting sheet say about the top scorer? | He cut to the middle | He always shot left-handed from the point | He passed behind the net | He was injured | detail
 
 === band 2 | sandbox | The Piston Door
 Jun wanted to build a secret door for his base. He watched a video, but it went too fast, so he found a written guide instead. The guide had seven steps, and each one had a picture.
@@ -146,7 +146,7 @@ Step one said to place two sticky pistons facing up. Step two said to put the do
 
 He went back to the guide and read every step slowly. In step three, he found what he had missed. The pistons needed a power line connected to them, and he had never built it. Jun added the missing line, flipped the lever, and the wall slid down into the floor. His secret door finally worked. He decided that next time he would read the whole guide before starting.
 ? Why didn't the door work at first? | Jun skipped a step | The guide was wrong | The lever was broken | The pistons faced down | cause
-? What did Jun decide for next time? | To read the whole guide first | To watch more videos | To ask a friend | To stop building doors | detail
+? What did Jun decide for next time? | Read the whole guide | Watch more videos before building anything | Ask a friend | Stop building doors | detail
 
 === band 2 | skiing | Wind Hold
 The forecast called for sunshine, so Talia and her friends got to the mountain early. They wanted first tracks on the top runs. But when they reached the main chairlift, it was not moving.
@@ -154,8 +154,8 @@ The forecast called for sunshine, so Talia and her friends got to the mountain e
 A board beside the lift line said, "Wind hold. Upper lifts closed until further notice." Talia's friend Max groaned and wanted to wait. Talia read the rest of the board. At the bottom, it said that the lower lifts were open and that the terrain park was in great shape.
 
 They spent the morning on the lower mountain, hitting jumps and rails. Around noon, they checked the board again. It now said that the upper lifts were open. By then, the wind had calmed down, and the top runs were still mostly untouched. Talia said reading the whole board had saved their day.
-? Why was the main chairlift not moving? | There was a wind hold | It was broken | It was too early | There was no snow | cause
-? What did Talia notice by reading the whole board? | The lower lifts and park were open | The mountain was closed | Tickets were half price | Max was right | detail
+? Why was the main chairlift not moving? | A wind hold | It was broken and waiting for a repair crew | It was too early | There was no snow | cause
+? What did Talia notice by reading the whole board? | Lower lifts were open | The whole mountain was closed for the day | Tickets were half price | Max was right | detail
 
 === band 2 | e-bikes | Range Anxiety
 Tyler planned a long ride to the lake with his e-bike. The display said the battery had forty kilometres of range left. The lake was only fifteen kilometres away, so he figured he had plenty.
@@ -164,7 +164,7 @@ He rode in Turbo mode the whole way, enjoying the speed. When he reached the lak
 
 He opened the bike's manual on his phone and searched for "range." The manual explained that the range number is just an estimate. It changes depending on the mode, the hills, and even the weather. Turbo mode uses much more power, so the range drops faster. Tyler switched to Eco for the ride home and made it back with a few kilometres to spare.
 ? Why did the range drop so much? | Turbo mode used a lot of power | The battery was old | The bike was broken | The lake was farther than he thought | cause
-? What did Tyler learn from the manual? | The range number is only an estimate | The bike needs a new battery | Eco mode is slower than walking | He should not ride to the lake | main-idea
+? What did Tyler learn from the manual? | Range is an estimate | The bike needs a brand new battery right away | Eco mode is slower than walking | He should not ride to the lake | main-idea
 
 === band 2 | creatures | Type Matchups
 Hana's creature team kept losing to the gym leader. Her strongest creature was a fire lizard, and it lost every time to the leader's water turtle. She trained it for hours, but it still lost.
@@ -172,9 +172,9 @@ Hana's creature team kept losing to the gym leader. Her strongest creature was a
 Finally, she opened the battle guide in the menu. She had always skipped it because it looked boring. The guide showed a chart. Water beats fire. Grass beats water. Fire beats grass. Under the chart was a tip: "Choose creatures with an advantage over your opponent's type."
 
 Hana realized she had been fighting the wrong way. She went back to the forest and caught a small grass creature with leafy ears. It was not very strong yet, but it had the advantage. After a little training, she challenged the gym leader again. Her grass creature beat the water turtle in just three turns.
-? Why did Hana keep losing? | Fire is weak against water | Her lizard was too young | The leader cheated | She forgot to heal | cause
-? What does the guide's tip mean? | Pick creatures whose type beats the opponent's | Always pick the strongest creature | Train for many hours | Avoid gym leaders | main-idea
-? What happened after Hana used the grass creature? | She won in three turns | She lost again | The gym was closed | The creature ran away | detail
+? Why did Hana keep losing? | Fire is weak to water | Her lizard was too young to fight a gym leader | The leader cheated | She forgot to heal | cause
+? What does the guide's tip mean? | Use type advantages | Always pick the strongest creature you have | Train for many hours | Avoid gym leaders | main-idea
+? What happened after Hana used the grass creature? | She won quickly | She lost again to the same leader | The gym was closed | The creature ran away | detail
 
 === band 2 | football | The Play Card
 Before each play, the quarterback on Diego's team looks at a card on his wristband. The card has a list of plays with numbers next to them. The coach shouts a number from the sideline, and the quarterback finds the play on his card.
@@ -182,7 +182,7 @@ Before each play, the quarterback on Diego's team looks at a card on his wristba
 In the second half, the coach called out "Twenty-two." Diego, a receiver, also had a card. He checked it quickly. Play twenty-two said that he should run ten yards and turn toward the sideline. He usually ran straight down the field, so this was new.
 
 On the snap, Diego ran his ten yards and turned. The ball was already in the air. He caught it right at the sideline and stepped out of bounds, stopping the clock. The coach pumped his fist. If Diego had not read the card, he would have been running the wrong way.
-? How does the quarterback know which play to run? | He finds the number on his wristband card | The coach runs onto the field | He makes it up | The receivers tell him | detail
+? How does the quarterback know which play to run? | His wristband card | The coach runs onto the field to tell him | He makes it up | The receivers tell him | detail
 ? Why did Diego step out of bounds? | To stop the clock | Because he slipped | To avoid a tackle | Because the play was over | inference
 
 === band 2 | survival | The Water Filter
@@ -192,7 +192,7 @@ Riley ignored it and drank anyway. Her thirst meter filled up, but a few seconds
 
 She checked the crafting menu and found a recipe for a water filter. It needed sand, charcoal, and a plastic bottle. Riley had sand and a bottle, and she burned some wood at her campfire to make charcoal. Once she built the filter, the message changed to "Clean water collected." Her character recovered, and she never drank from the stream directly again.
 ? What happened when Riley ignored the warning? | Her character got sick | Her thirst meter stayed empty | She found treasure | Nothing happened | cause
-? How did Riley make charcoal? | By burning wood at her campfire | By mining rocks | By buying it | By filtering water | detail
+? How did Riley make charcoal? | Burning wood | By mining rocks in the cave by the river | By buying it | By filtering water | detail
 
 === band 2 | science | Why Ice Is Slippery
 Most people think ice is slippery because it is smooth. That is only part of the answer. Scientists have found that the very top of the ice acts strangely. Even when it is cold, the surface has a super thin layer that behaves almost like water.
@@ -200,8 +200,8 @@ Most people think ice is slippery because it is smooth. That is only part of the
 When you skate, your blade presses down and rubs against the ice. This creates a bit of heat and helps keep that thin layer slippery. The blade glides on top of it, which is why skaters can move so fast.
 
 The temperature of the ice matters too. Hockey rinks are kept a little colder than figure skating rinks. Colder ice is harder and faster, which helps the puck slide. Figure skaters like slightly warmer ice because it is softer for landing jumps.
-? What makes ice slippery, according to the passage? | A very thin layer on top that acts like water | The ice is always wet | Skates have oil on them | The rink is painted | main-idea
-? Why do figure skaters prefer slightly warmer ice? | It is softer for landing jumps | It is faster | It looks better | It melts less | detail
+? What makes ice slippery, according to the passage? | A thin watery layer | The ice is always wet from the zamboni | Skates have oil on them | The rink is painted | main-idea
+? Why do figure skaters prefer slightly warmer ice? | Softer landings | It is faster for racing around the rink | It looks better | It melts less | detail
 
 === band 2 | mystery | The Missing Jersey
 On the morning of the final game, Ella's jersey was gone. She had hung it in her locker the night before. Now the hook was empty.
@@ -209,8 +209,8 @@ On the morning of the final game, Ella's jersey was gone. She had hung it in her
 Ella checked the lost-and-found bin. No jersey. She asked her teammates, but nobody had seen it. Then she noticed a small note on the bulletin board that she had walked past twice. It said, "All game jerseys collected for washing. Pick up at the equipment room before nine."
 
 Ella looked at the clock. It was eight fifty. She sprinted down the hall and reached the equipment room just as the manager was locking the door. He handed her the clean jersey with a smile. Ella laughed. The mystery had been solved by a note she should have read in the first place.
-? Where was Ella's jersey? | In the equipment room after being washed | In the lost-and-found | In a teammate's bag | Still in her locker | detail
-? What is the lesson of the story? | Reading notices can save a lot of trouble | Lockers are not safe | Never wash a jersey | Always arrive early | main-idea
+? Where was Ella's jersey? | The equipment room | In the lost-and-found box by the front door | In a teammate's bag | Still in her locker | detail
+? What is the lesson of the story? | Read notices | Lockers are not safe places to keep things | Never wash a jersey | Always arrive early | main-idea
 
 === band 2 | vr | The Balance Beam
 In the VR game "Sky Steps," players walk across beams between floating islands. The beams are narrow, and looking down makes most people dizzy, even though they are standing safely on their bedroom floor.
@@ -218,8 +218,8 @@ In the VR game "Sky Steps," players walk across beams between floating islands. 
 Before each level, a short tip appears on a floating sign. Felix usually ignored the signs and jumped right in. He kept falling off the beam on level four. Finally, he stopped and read the sign. It said, "Look at the far end of the beam, not your feet."
 
 Felix tried it. Instead of staring down, he fixed his eyes on the island ahead. Suddenly, he felt steadier. He crossed the beam without wobbling once. Later, his gym teacher told him the same trick works on real balance beams. Your body balances better when your eyes focus on a point in front of you.
-? What tip helped Felix cross the beam? | Look at the far end, not your feet | Walk faster | Close your eyes | Hold the controller tighter | detail
-? Why did Felix keep falling on level four? | He ignored the tip and looked down | The game had a bug | The beam was moving | His headset was loose | inference
+? What tip helped Felix cross the beam? | Look at the far end | Walk faster so you finish before you fall | Close your eyes | Hold the controller tighter | detail
+? Why did Felix keep falling on level four? | He looked down | The game had a bug that tilted the beam | The beam was moving | His headset was loose | inference
 
 === band 2 | everyday | The Microwave Warning
 Noah was making a late-night snack. He put a bowl of leftover noodles in the microwave. Then he noticed a tiny sticker inside the door. It read, "Do not use metal. Sparks may damage the oven."
@@ -227,5 +227,5 @@ Noah was making a late-night snack. He put a bowl of leftover noodles in the mic
 Noah looked at his bowl. It had a thin gold line painted around the edge. He wondered if that counted as metal. He searched it on his phone and found out that yes, painted metal trim can cause sparks.
 
 He moved the noodles into a plain glass bowl and started the microwave again. A few minutes later, his snack was steaming hot. The next morning, his mom thanked him. That gold-trimmed bowl was from his great-grandmother, and it would have been ruined. Noah was glad he had read the sticker.
-? Why did Noah change bowls? | The gold trim could cause sparks | The bowl was too small | The noodles were cold | His mom told him to | cause
-? Why was his mom especially thankful? | The bowl belonged to his great-grandmother | The microwave was new | She wanted noodles | It was late | detail
+? Why did Noah change bowls? | The gold trim | The bowl was too small for the noodles | The noodles were cold | His mom told him to | cause
+? Why was his mom especially thankful? | It was a family heirloom | The microwave was brand new and expensive | She wanted noodles | It was late | detail

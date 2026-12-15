@@ -693,3 +693,152 @@ details summary {
   align-items: center;
   font-weight: 600;
 }
+
+.brand-mark {
+  width: 72px;
+  height: 72px;
+  border-radius: 18px;
+}
+
+.display {
+  font-size: 2em;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.lead {
+  font-size: 1.1em;
+  line-height: 1.45;
+}
+
+.hero-title {
+  font-weight: 800;
+}
+
+.hero-sub {
+  font-size: 0.62em;
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+.center-text {
+  text-align: center;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stat-value {
+  font-size: 1.5em;
+  font-weight: 750;
+}
+
+.stat-label {
+  font-size: 0.8em;
+  color: var(--muted);
+}
+
+.level-dots {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.level-dots span {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+}
+
+.level-dots span.on {
+  background: var(--accent);
+}
+
+.segmented {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.segmented button {
+  min-height: 44px;
+  border: 0;
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9em;
+}
+
+.segmented button + button {
+  border-left: 1px solid var(--border);
+}
+
+.segmented button.active {
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+}
+
+.list.compact li {
+  padding: 6px 0;
+}
+
+.prose ul {
+  padding-left: 20px;
+  margin: 8px 0;
+}
+
+.prose li + li {
+  margin-top: 6px;
+}
+
+.prose p {
+  line-height: 1.5;
+}
+
+details > summary {
+  cursor: pointer;
+  font-weight: 650;
+  min-height: 32px;
+  display: flex;
+  align-items: center;
+}
+
+figure.chart {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+figure.chart svg {
+  width: 100%;
+  height: auto;
+}
+
+.chart .grid {
+  stroke: var(--border);
+  stroke-width: 1;
+}
+
+.chart text.axis {
+  fill: var(--muted);
+  stroke: none;
+  font-size: 11px;
+}
+
+.chart .line {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+
+.chart .dot {
+  fill: var(--accent);
+}

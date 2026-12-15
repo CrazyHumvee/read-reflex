@@ -1,0 +1,119 @@
+=== band 4 | hockey | The Science of a Slapshot
+A slapshot looks like pure strength: a player winds up, swings the stick, and the puck rockets toward the net faster than many highway drivers travel. But physicists who have analysed high-speed footage have discovered that the stick itself does much of the work, functioning less like a hammer and more like a spring.
+
+During a slapshot, the blade deliberately strikes the ice a few centimetres behind the puck. The player leans their weight onto the shaft, causing the stick to bend noticeably. For a fraction of a second, the stick stores energy in that flex, much as a bow stores energy when its string is drawn back. As the blade slides forward into the puck, the shaft snaps straight again, releasing the stored energy and adding considerable speed to the shot.
+
+This explains why equipment manufacturers advertise a property called flex, a number describing how much force is required to bend a stick. A stiffer stick can store more energy but requires greater strength to load properly. A player who chooses a stick that is too stiff for their size may actually shoot more slowly, because they cannot bend it enough to benefit.
+
+Consequently, coaches often recommend that younger players use a more flexible stick, even though it may seem less impressive.
+? What does the stick act like during a slapshot? | A spring | A hammer | A shovel | A rope | main-idea
+? Why does the blade strike the ice before the puck? | To bend the stick | To slow the puck down so it is easier to aim | To clear away snow | To aim more accurately | cause
+? Why might a stick that is too stiff produce a slower shot? | It cannot be bent enough | It is too light to hit the puck very hard | It breaks easily | It is too short for the player | inference
+
+=== band 4 | football | Concussion Awareness
+For much of football's history, a player who took a hard hit to the head and seemed dazed was often described as having had his bell rung. He might sit out a few plays and then return to the game. Today, medical understanding of concussions has changed that attitude dramatically, and most leagues now require a player with suspected concussion symptoms to be removed from play immediately.
+
+A concussion is a brain injury caused when a blow or sudden movement makes the brain shift inside the skull. It may not involve losing consciousness, which is one reason it was overlooked for so long. Symptoms can include headaches, confusion, sensitivity to light, difficulty concentrating, and irritability, and some of them may not appear until hours after the injury.
+
+The particular danger lies in returning too soon. A brain that has not fully healed is more vulnerable, and a second impact during recovery can cause more serious and longer-lasting damage. For that reason, many medical guidelines recommend a gradual return, beginning with rest and progressing through light activity before full contact is allowed, with each step approved by a health professional.
+
+Players are increasingly encouraged to report symptoms in teammates as well as themselves. Speaking up is no longer viewed as weakness but as an essential part of protecting the team.
+? Why were concussions overlooked for so long? | No blackout is needed | They were very rare in football until recently | Players always reported them | Doctors could not treat them | cause
+? What is the particular danger of returning too soon? | A second hit is worse | The player will be too slow to keep up with the game | The team will lose the game | The helmet may not fit | detail
+? How has the view of reporting symptoms changed? | It now protects the team | It is now against the rules of most leagues | It is still seen as weakness | Only coaches are allowed to report | inference
+
+=== band 4 | skiing | Making Snow
+Ski resorts cannot always depend on the weather. A warm autumn or a dry winter can leave slopes bare during the busiest weeks of the season, so many resorts manufacture snow using machines often called snow guns. The process relies on a few basic principles of physics, and it works only under specific conditions.
+
+Snow guns spray a fine mist of water into cold air, frequently combined with compressed air that breaks the water into tiny droplets. As the droplets fly through the air, they lose heat and freeze before reaching the ground. To encourage freezing, some systems add microscopic particles that act as nuclei, giving ice crystals a surface on which to begin forming.
+
+Temperature alone does not determine whether snowmaking will succeed. Humidity matters as well. In dry air, water evaporates more readily, and evaporation draws heat away from the remaining droplets, helping them freeze. On humid days, the machines may struggle even when the thermometer reads below freezing. Operators therefore watch a measurement called the wet-bulb temperature, which combines both factors.
+
+Manufactured snow differs from natural snow. Instead of delicate six-sided flakes, it consists of small, dense pellets of ice. Skiers often describe it as faster and harder, and it tends to last longer when temperatures rise.
+? Why do ski resorts make snow? | Weather is unreliable | Natural snow is too soft for most skiers to enjoy | Machines are cheaper than lifts | Skiers prefer pellets | cause
+? How does dry air help snowmaking? | Evaporation cools drops | It adds tiny particles to the water as it sprays | It warms the snow guns | It makes the flakes bigger | detail
+? How is manufactured snow different from natural snow? | It is dense ice pellets | It melts much faster when the weather gets warm | It forms delicate six-sided flakes | It is much softer | detail
+
+=== band 4 | e-bikes | Lithium Battery Safety
+Nearly every e-bike is powered by a lithium-ion battery, the same general technology found in phones and laptops. These batteries store a remarkable amount of energy in a compact package, which is exactly what makes them useful. That same concentration of energy, however, means that a damaged or poorly made battery can overheat, and in rare cases it can catch fire in a way that is difficult to extinguish.
+
+Fire departments in several cities have reported an increase in battery fires as e-bikes and scooters have become more common. Investigations frequently point to the same causes: batteries that were damaged in a crash, cheap replacement batteries that lack proper safety certification, and chargers that were not designed for the specific battery being charged.
+
+Several habits substantially reduce the risk. Owners should use only the charger supplied by the manufacturer or an approved replacement, avoid charging overnight or while no one is home, and keep the battery away from exits so that a fire would not block an escape route. A battery that has been dropped, swollen, or is giving off an unusual smell should be taken out of service and inspected.
+
+None of this means that e-bikes are unusually dangerous. It means that a powerful tool deserves the same respect as any other source of stored energy.
+? What makes lithium-ion batteries both useful and risky? | Packed energy | They are very heavy for their size and hard to carry | They never need charging | They are made of paper | main-idea
+? What is one common cause of battery fires? | The wrong charger | Riding through deep puddles in the rain | Riding too slowly | Leaving the bike outside | cause
+? What should owners do with a swollen battery? | Retire and inspect it | Charge it overnight so it is ready by morning | Keep it near the door | Cover it with tape | instruction
+
+=== band 4 | sandbox | Procedural Generation
+When a player starts a new world in many sandbox games, the mountains, rivers, caves, and forests they explore have never existed before and may never be seen by anyone else. Nobody designed that particular landscape by hand. Instead, the game generated it using a technique known as procedural generation, in which mathematical rules produce content automatically.
+
+The process typically begins with a number called a seed. The game feeds the seed into a set of formulas that produce smooth patterns of random-looking values, sometimes called noise. One layer of noise might determine the height of the ground, another the temperature, and another the moisture. Combining those layers allows the game to decide that a high, cold, dry area should become a rocky peak, while a low, warm, wet area becomes a swamp.
+
+An intriguing consequence is that worlds are reproducible. Because the formulas are fixed, entering the same seed always creates the same world. Players often share interesting seeds online, recommending one that places a village beside a canyon or begins on a tiny island.
+
+Procedural generation allows a small development team to offer an essentially endless variety of places to explore. The challenge for designers is making sure the results feel natural and interesting, rather than repetitive.
+? What is procedural generation? | Rules that build content | Designers carefully building each world by hand | Copying worlds from other players | Drawing maps on paper | main-idea
+? Why does the same seed always create the same world? | The formulas are fixed | The game saves every world online | Designers check each world | Players draw the map themselves | cause
+? What is the main challenge for designers? | Avoiding repetitive worlds | Creating enough seeds for every single player | Making worlds smaller | Stopping players from sharing seeds | inference
+
+=== band 4 | creatures | Animal Migration
+Every year, enormous numbers of animals undertake journeys so long that scientists are still uncovering how they accomplish them. Arctic terns fly from the far north to Antarctica and back, experiencing more daylight than almost any other creature. Monarch butterflies travel thousands of kilometres to forests they have never seen, guided by instincts inherited from great-grandparents that made the trip.
+
+Researchers have identified several navigation tools. Many birds appear to sense Earth's magnetic field, possibly through specialized proteins in their eyes, allowing them to perceive direction somewhat like an internal compass. Others orient themselves using the position of the sun, adjusting for the time of day with an internal clock. Some species of birds even learn star patterns as chicks and use them to navigate at night.
+
+Smell also plays a role. Salmon that have spent years in the ocean return to the exact stream where they hatched, apparently recognizing its distinctive chemical signature as they swim upriver.
+
+Migration is increasingly threatened by human changes to the landscape. Bright city lights disorient birds flying at night, and dams block the routes that fish depend on. Conservation groups have responded by encouraging buildings to dim their lights during migration seasons and by constructing fish ladders that allow salmon to bypass obstacles.
+? What is one way birds may sense direction? | Magnetic sensing | Following airplanes along their flight paths | Listening to other animals | Reading the wind | detail
+? How do salmon find the stream where they hatched? | By smell | By following the sun back to the coast | By using stars | By following other fish | detail
+? Why are some buildings asked to dim their lights? | Lights confuse birds | To save money on electricity during winter | Fish swim toward bright lights | Butterflies prefer dark forests | cause
+
+=== band 4 | racing | Formula Engineering
+Modern racing cars are designed not simply to be powerful, but to press themselves into the track. Engineers shape the car's wings and underside so that air flowing over and under the body creates downforce, a force that pushes the car downward. More downforce means the tires grip the road more firmly, allowing the car to take corners at speeds that would send an ordinary vehicle skidding off the track.
+
+The wings on a racing car work like an upside-down airplane wing. An airplane wing is curved so that air moves faster over the top, reducing pressure above the wing and producing lift. Flipping the shape reverses the effect. At high speed, some racing cars generate so much downforce that engineers have calculated they could theoretically drive upside down along the ceiling of a tunnel.
+
+Downforce comes with a cost. The same airflow that pushes the car down also creates drag, which slows it on straight sections. Teams therefore adjust their wing angles for each track. On a circuit with many tight corners, they choose more downforce. On a track dominated by long straightaways, they reduce it to gain top speed.
+
+Choosing the right balance often matters as much as the skill of the driver, and small adjustments can separate a winning car from a mediocre one.
+? What is downforce? | Air pushing the car down | The weight of the driver pressing on the seat | The power of the engine | The speed on a straightaway | main-idea
+? Why do teams use less downforce on tracks with long straightaways? | Downforce also creates drag | Downforce makes the car too light | Straightaways have no air | The tires get too hot | cause
+? How is a racing car's wing related to an airplane wing? | It is flipped | It is much larger than an airplane wing | It is made of the same metal | It produces lift | detail
+
+=== band 4 | battle royale | Matchmaking
+When a player presses the button to start a match in an online game, a system called matchmaking decides who they will play with and against. Most players never think about it, but matchmaking has an enormous influence on whether a game feels fair, frustrating, or fun.
+
+Many games estimate each player's skill using a rating that rises after wins and falls after losses. The system then tries to place players with similar ratings together. In theory, this produces balanced matches in which everyone has a reasonable chance of winning. In practice, it involves trade-offs. Searching for a perfect match can take a long time, especially late at night or in regions with fewer players. Most systems therefore gradually widen the acceptable skill range the longer a player waits.
+
+Connection quality adds another constraint. Players who are physically far from a server may experience delays between their actions and the game's response, which can feel like an unfair disadvantage. Matchmaking usually weighs skill against connection speed, accepting a slightly less balanced match to provide a smoother experience.
+
+Players sometimes complain that matchmaking is rigged against them after a string of losses. Usually, the explanation is less dramatic: after several wins, a player's rating rises, and they begin facing stronger opponents.
+? What does matchmaking decide? | Who you play with | Which weapons appear around the map each match | How big the map is | When the game updates | main-idea
+? Why do systems widen the skill range over time? | Waits get too long | Players ask them to in the settings menu | Ratings stop working at night | Servers run out of space | cause
+? What is a common reason players start losing after several wins? | Tougher opponents | The game is secretly rigged against them | Their connection gets worse | The game removes their gear | inference
+
+=== band 4 | outdoors | Hypothermia
+Hypothermia occurs when the body loses heat faster than it can produce it, causing core temperature to drop below the range needed for normal function. Many people associate it with extreme cold, but it frequently develops in conditions that seem only mildly uncomfortable. A hiker caught in a cool rain with a strong wind can become hypothermic even when the air temperature is well above freezing.
+
+Water is a significant factor because it conducts heat away from the body far more efficiently than air. Wet clothing, particularly cotton, loses most of its insulating ability. This is why experienced outdoor travellers often repeat the warning that cotton kills, and why they choose synthetic fabrics or wool, which retain some warmth even when damp.
+
+The early signs include shivering, clumsy hands, and difficulty performing simple tasks. As the condition worsens, a person may become confused, slur their speech, or make poor decisions, sometimes insisting that they feel fine. Ironically, severe hypothermia can cause shivering to stop, which is a dangerous sign rather than an improvement.
+
+Prevention involves dressing in layers, carrying waterproof gear, eating enough food to fuel heat production, and recognizing the warning signs in companions as well as oneself. Because confusion is a symptom, the affected person may be the last to notice the problem.
+? Why can hypothermia happen above freezing? | Wind and rain | Hikers walk too fast and get sweaty and tired | The sun stops working | Cotton is too warm | cause
+? Why is cotton a poor choice in wet weather? | It stops insulating | It is far too heavy to carry on long hikes | It dries too quickly | It attracts insects | detail
+? Why might the affected person be the last to notice the problem? | Confusion is a symptom | They are too busy hiking | They are shivering too hard | Their friends hide it from them | inference
+
+=== band 4 | virtual reality | Haptic Feedback
+Virtual reality headsets can fool the eyes and ears remarkably well, but the sense of touch remains far harder to simulate. When a player reaches out to grab a virtual object, their hand closes on empty air, and that absence instantly reminds them that the world is not real. Engineers working on haptic feedback, the technology of simulating touch, are trying to close that gap.
+
+The simplest form of haptics is vibration. Most controllers contain small motors that rumble when a player fires a weapon or touches a surface. More sophisticated systems use precisely timed pulses to suggest textures, so that dragging a finger across virtual sand feels different from sliding it along virtual glass.
+
+Researchers are experimenting with considerably more ambitious approaches. Some gloves contain tiny inflatable pockets that press against the fingertips, simulating the sensation of holding an object. Others use cables to resist finger movement, so a virtual ball feels solid when squeezed. A few laboratories have even developed devices that use focused ultrasound to create pressure sensations in mid-air without any contact.
+
+Each approach involves compromises between realism, comfort, weight, and cost. For now, most players experience touch in virtual reality only through simple vibrations. Yet even that small signal noticeably increases the feeling of being present in a virtual world.
+? Why is touch hard to simulate in virtual reality? | Hands grab empty air | Headsets are too heavy to wear for long | Controllers are too expensive | Players cannot see their hands | cause
+? How can timed vibration pulses be used? | To suggest textures | To charge the controllers while you play | To change the music | To move the player forward | detail
+? What do all haptic approaches involve? | Trade-offs | Focused ultrasound in the air | Inflatable gloves | Expensive cables | main-idea

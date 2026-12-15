@@ -97,7 +97,10 @@ export function FunctionalExercise({ api }: ExerciseProps) {
     setCurrent({ task: picked.item, previouslySeen: picked.previouslySeen, trialId: live.newTrialId() });
   }, []);
 
+  const started = useRef(false);
   useEffect(() => {
+    if (started.current) return;
+    started.current = true;
     pickNext();
   }, [pickNext]);
 

@@ -106,7 +106,10 @@ export function SentenceExercise({ api }: ExerciseProps) {
     setPhase('ready');
   }, []);
 
+  const started = useRef(false);
   useEffect(() => {
+    if (started.current) return;
+    started.current = true;
     if (isDemo) {
       setItem(DEMO_SENTENCE);
       return;

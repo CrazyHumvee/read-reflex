@@ -138,7 +138,10 @@ export function task(spec: TaskSpec): FunctionalTask {
       const [label, ...value] = entry.split(':');
       return { label: label.trim(), value: value.join(':').trim() };
     });
-  const instructionText = texts.filter((text) => text.role === 'instruction').map((text) => `"${text.text}"`).join(' ');
+  const instructionText = texts
+    .filter((text) => text.role === 'instruction')
+    .map((text) => text.text)
+    .join(' ');
   return {
     id: `fn-${spec.id}`,
     revision: 1,
@@ -167,6 +170,6 @@ export function task(spec: TaskSpec): FunctionalTask {
       .filter(Boolean)
       .map((value) => controls.find((control) => control.label === value || control.id === value || control.id === slugify(value, 24))?.id ?? value),
     hints: [NEUTRAL_HINT, spec.hint ?? 'Read the highlighted text, then try again.'],
-    explanation: spec.why ?? `The screen said ${instructionText}.`
+    explanation: spec.why ?? `The screen said: ${/[.!?]$/.test(instructionText) ? instructionText : `${instructionText}.`}`
   };
 }

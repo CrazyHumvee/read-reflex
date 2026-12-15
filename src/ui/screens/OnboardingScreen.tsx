@@ -41,9 +41,7 @@ export function OnboardingScreen() {
     return (
       <Screen>
         <section className="stack grow" style={{ justifyContent: 'center' }}>
-          <div className="brand-mark" aria-hidden="true">
-            RR
-          </div>
+          <img className="brand-mark" src="./icon.svg" alt="" />
           <h1 className="display">Read Reflex</h1>
           <p className="lead">Short daily training to make reading words, sentences and on-screen instructions faster and more automatic.</p>
           <div className="card soft small stack" style={{ gap: 6 }}>

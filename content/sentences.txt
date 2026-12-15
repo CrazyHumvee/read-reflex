@@ -9,22 +9,22 @@ Press E to open the door. | How do you open the door? | Press E | Press Q | Jump
 Hold F to pick up the crate. | What do you do to get the crate? | Hold F | Tap F once | Press E | Jump on it | instruction
 The blue key opens the gate. | Which key opens the gate? | The blue key | The red key | The gold key | Any key | detail
 Do not step on the red tiles. | Which tiles are unsafe? | The red tiles | The blue tiles | The green tiles | All of the tiles | negation
-The shop closes after round three. | When can you no longer shop? | After round three | Before round one | During round two | Never | condition
+The shop closes after round three. | When can you no longer shop? | After round three | Before round one starts | During round two | Only at the very start | condition
 Jump twice to reach the ledge. | How do you reach the ledge? | Jump twice | Jump once | Climb the wall | Use a ladder | instruction
-Your squad needs one more player. | What is the squad missing? | One player | One weapon | A vehicle | Two keys | detail
-Swim fast because the shark follows you. | Why should you swim fast? | A shark is following | The water is cold | The timer is short | The coins sink | cause
+Your squad needs one more player. | What is the squad missing? | One player | One more weapon | A vehicle for the squad | Two keys | detail
+Swim fast because the shark follows you. | Why should you swim fast? | A shark | The water is cold | The timer is almost up | The coins sink | cause
 Wood is needed to build a wall. | What do you need for a wall? | Wood | Stone | Gold | Sand | detail
 Craft a torch before entering the cave. | What should you do first? | Craft a torch | Enter the cave | Find a sword | Eat some food | sequence
 The boss is weak to ice attacks. | What works best against the boss? | Ice attacks | Fire attacks | Hiding | Blocking | inference
 Only two players can ride the boat. | How many players fit on the boat? | Two | One | Three | Four | detail
-Reload before the next wave starts. | When should you reload? | Before the next wave | During the next wave | After you run out | Never | sequence
+Reload before the next wave starts. | When should you reload? | Before the next wave | During the next wave | After you run out of ammo | Never | sequence
 You cannot sprint while carrying gold. | What stops you from sprinting? | Carrying gold | Low health | Being in water | Standing still | negation
-Stand on the plate to open it. | How does it open? | Stand on the plate | Hit the gate | Use a key | Wait for night | instruction
+Stand on the plate to open it. | How does it open? | Stand on it | Hit the gate with a sword | Use a key | Wait for night | instruction
 The bridge breaks after one crossing. | How many times can you cross the bridge? | Once | Twice | Many times | Never | inference
 Mobs appear when the sun goes down. | When do mobs appear? | At night | At sunrise | At noon | When it rains | condition
-Drop your loot at the safe zone. | Where should the loot go? | The safe zone | The shop | The river | The cave | instruction
+Drop your loot at the safe zone. | Where should the loot go? | The safe zone | The shop by the river | The river | The cave behind the camp | instruction
 Green potions heal, purple potions hurt. | Which potion should you drink to heal? | Green | Purple | Both | Neither | detail
-The elevator needs power to move. | Why won't the elevator move? | It has no power | It is full | It is locked | It is too high | cause
+The elevator needs power to move. | Why won't the elevator move? | No power | It is full of players | It is locked | It is too high up | cause
 @topic sports
 Skate to the bench for a line change. | Where should you go? | The bench | The net | The faceoff dot | The locker room | instruction
 The goalie stops every high shot. | Where should you aim? | Low | High | At the goalie | Over the net | inference
@@ -38,24 +38,24 @@ Shoot when the goalie moves left. | When should you shoot? | When the goalie mov
 Wear a helmet on the half-pipe. | What must you wear? | A helmet | A jersey | Gloves only | Nothing extra | instruction
 @topic outdoors
 The chairlift stops at four o'clock. | When does the chairlift stop? | At four | At two | At six | At noon | detail
-Stay on green runs today. | Which runs should you use? | Green runs | Black runs | Blue runs | Any run | instruction
+Stay on green runs today. | Which runs should you use? | Green runs | Black runs only | Blue runs | Any run you like | instruction
 Ice makes the trail very slippery. | Why is the trail slippery? | Ice | Mud | Rain | Leaves | cause
-Charge the bike before the long ride. | When should you charge the bike? | Before the ride | During the ride | After the ride | Never | sequence
+Charge the bike before the long ride. | When should you charge the bike? | Before the ride | During the ride | After the ride is over | Never | sequence
 Eco mode saves the most battery. | Which mode uses the least battery? | Eco mode | Turbo mode | Sport mode | Walk mode | detail
-The trail is closed to bikes. | Who cannot use the trail? | Bike riders | Walkers | Runners | Dog walkers | negation
+The trail is closed to bikes. | Who cannot use the trail? | Bike riders | Walkers | People running | Anyone with a dog | negation
 Turn back if the fog gets thick. | What should you do in thick fog? | Turn back | Ride faster | Keep going | Wait at the top | condition
-Bring water because there is no fountain. | Why bring water? | There is no fountain | It is very hot | The ride is short | A friend asked | cause
-Brake early on the steep hill. | When should you brake? | Early on the hill | At the bottom | Never | After the turn | instruction
+Bring water because there is no fountain. | Why bring water? | No fountain | It is very hot outside | The ride is short | A friend asked you to | cause
+Brake early on the steep hill. | When should you brake? | Early | At the bottom of the hill | Never | After the last turn | instruction
 The lodge sells hot chocolate inside. | Where can you buy hot chocolate? | Inside the lodge | At the lift | On the trail | In the parking lot | detail
 @topic everyday
-Plug in the phone to finish updating. | What does the phone need? | To be plugged in | To be turned off | A new case | More storage | instruction
-The bus leaves five minutes early today. | What changed today? | The bus leaves early | The bus is late | There is no bus | The bus is free | detail
+Plug in the phone to finish updating. | What does the phone need? | Power | To be turned off | A new case | More storage space | instruction
+The bus leaves five minutes early today. | What changed today? | The bus leaves early | The bus is running late | There is no bus at all | The bus is free | detail
 Lunch is in the gym, not the cafeteria. | Where is lunch today? | The gym | The cafeteria | Outside | The library | negation
-Text me when you get home. | When should you text? | When you get home | Before you leave | At lunch | Every hour | condition
+Text me when you get home. | When should you text? | When you get home | Before you leave the house | At lunch | Every hour | condition
 Wash your hands before you eat. | What comes first? | Washing hands | Eating | Drying dishes | Setting the table | sequence
 The game updates when you restart. | What starts the update? | Restarting | Charging | Signing in | Waiting a day | cause
-Your order is ready at the counter. | Where is the order? | At the counter | At your table | In the car | On its way | detail
-Keep the door closed for the cat. | Why keep the door closed? | So the cat stays in | It is cold | It is noisy | To save power | inference
+Your order is ready at the counter. | Where is the order? | At the counter | At your table by the window | In the car | On its way to you | detail
+Keep the door closed for the cat. | Why keep the door closed? | To keep the cat in | It is cold outside | It is noisy in the hall | To save power | inference
 The movie starts after the trailers. | What plays first? | The trailers | The movie | The credits | An intermission | sequence
 Grandma calls every Sunday at noon. | When does Grandma call? | Sunday at noon | Saturday morning | Every night | Monday at noon | detail
 @topic gaming
@@ -63,17 +63,17 @@ The gate opens only at night. | When can you go through the gate? | At night | I
 Pick the gold chest, not silver. | Which chest should you pick? | Gold | Silver | Both | Neither | negation
 Use the rope to cross the gap. | How do you cross the gap? | Use the rope | Jump it | Swim | Build a bridge | instruction
 Collect three gems to unlock the tower. | How many gems unlock the tower? | Three | One | Five | Ten | detail
-Hide in the grass to avoid guards. | How do you avoid guards? | Hide in the grass | Run past them | Fight them | Wait at the gate | instruction
+Hide in the grass to avoid guards. | How do you avoid guards? | Hide in the grass | Run right past them | Fight them | Wait at the gate until dark | instruction
 The trader wants fish for the map. | What does the trader want? | Fish | Gold | A sword | Wood | detail
 Lava hurts, so build a bridge first. | Why build a bridge first? | Lava hurts you | It is faster | It gives coins | The trader asked | cause
-Fill the bottle at the river. | Where do you fill the bottle? | At the river | At the shop | At the cave | At the camp | instruction
+Fill the bottle at the river. | Where do you fill the bottle? | At the river | At the shop in town | At the cave | At the camp | instruction
 The ghost only moves when you look away. | When does the ghost move? | When you look away | When you look at it | Every few seconds | Never | condition
-Pets follow you after you feed them. | What makes a pet follow you? | Feeding it | Calling it | Petting it | Waiting | cause
+Pets follow you after you feed them. | What makes a pet follow you? | Feeding it | Calling its name | Petting it | Waiting for it to come | cause
 @topic sports
-Line up behind the blue line. | Where should players line up? | Behind the blue line | On the red line | In the crease | At the bench | instruction
+Line up behind the blue line. | Where should players line up? | Behind the blue line | On the red line | In the crease | At the bench by the door | instruction
 The game starts at seven sharp. | What time does the game start? | Seven | Six | Eight | Seven thirty | detail
 Ice the puck to stop the rush. | Why ice the puck? | To stop the rush | To score | To change lines | To win the faceoff | cause
-Run the ball on third down. | What play should you call? | Run the ball | Pass deep | Kick it | Take a knee | instruction
+Run the ball on third down. | What play should you call? | Run the ball | Throw a deep pass | Kick it | Take a knee | instruction
 Tie your boots tight for skiing. | How should boots be tied? | Tight | Loose | Not at all | Halfway | instruction
 Fans must stay off the field. | Where can fans not go? | The field | The stands | The parking lot | The snack bar | negation
 The captain takes the opening faceoff. | Who takes the first faceoff? | The captain | The goalie | The coach | The newest player | detail
@@ -83,7 +83,7 @@ Keep your stick on the ice. | Where should your stick be? | On the ice | In the 
 
 @topic everyday
 Put your boots by the door. | Where do the boots go? | By the door | Under the bed | In the closet | Outside | instruction
-Call me if the bus is late. | When should you call? | If the bus is late | When you get on | At lunch | Every morning | condition
+Call me if the bus is late. | When should you call? | If the bus is late | When you get on the bus | At lunch | Every morning | condition
 Take the stairs, not the elevator. | How should you go up? | By the stairs | By the elevator | Either way | Not at all | negation
 The store is closed on Monday. | When can you not shop there? | Monday | Tuesday | Friday | Sunday | negation
 Mom picks you up after practice. | When does Mom pick you up? | After practice | Before practice | At lunch | At noon | sequence
@@ -91,127 +91,127 @@ Mom picks you up after practice. | When does Mom pick you up? | After practice |
 @topic gaming
 The red door requires two keys to open. | What do you need to open the red door? | Two keys | One key | A code | A crowbar | detail
 Players carrying gold cannot enter the vault. | Who is prevented from entering the vault? | Players carrying gold | Players without equipment | Players carrying a key | All players | negation | Carrying gold is the condition that prevents entry.
-You must defeat the guard before climbing the tower. | What has to happen first? | Defeat the guard | Climb the tower | Find a ladder | Open the chest | sequence
+You must defeat the guard before climbing the tower. | What has to happen first? | Defeat the guard | Climb the tower | Find a ladder for the wall | Open the chest | sequence
 Crafting a shield needs iron and two pieces of wood. | Which list makes a shield? | Iron and two wood | Gold and two wood | Iron and two stone | Two iron and wood | detail
 The storm circle shrinks every two minutes after landing. | How often does the circle shrink? | Every two minutes | Every five minutes | Once per match | Only at the start | detail
 Your teammate can revive you within thirty seconds. | How long does a teammate have to revive you? | Thirty seconds | Ten seconds | One minute | As long as they want | detail
-Trading is turned off while you are in a match. | When can you not trade? | During a match | In the lobby | After a match | On weekends | negation
-Feed your creature berries so it levels up faster. | Why give your creature berries? | To level up faster | To heal it | To trade it | To make it sleep | cause
-The bridge collapses if you stand on it too long. | What makes the bridge collapse? | Standing on it too long | Running on it | Jumping on it | Crossing at night | cause
+Trading is turned off while you are in a match. | When can you not trade? | During a match | In the lobby before a match | After a match | On weekends | negation
+Feed your creature berries so it levels up faster. | Why give your creature berries? | To level up faster | To heal it after a battle | To trade it | To make it sleep | cause
+The bridge collapses if you stand on it too long. | What makes the bridge collapse? | Staying on it | Running across it | Jumping on it | Crossing it at night | cause
 Night vision drains your battery while it is on. | What uses up battery? | Night vision | The map | Sprinting | Your flashlight off | cause
 Pick up the medkit, but leave the grenades behind. | What should you take? | The medkit | The grenades | Both | Neither | negation
 Only players at level ten can enter the arena. | Who can enter the arena? | Level ten players | Level five players | Every player | Players with a ticket | condition
 Hide in a locker when the alarm starts flashing. | When should you hide? | When the alarm flashes | When the lights go out | When you hear footsteps | At the start | condition
 The merchant buys diamonds but never sells them. | What does the merchant do with diamonds? | Buys them | Sells them | Trades them | Ignores them | negation
-Build your base near water so crops grow faster. | Why build near water? | Crops grow faster | Mobs stay away | It looks better | Boats are free | cause
-Swap to your pistol when the rifle runs empty. | When do you switch to the pistol? | When the rifle is empty | At the start | When you reload | When you crouch | condition
-The exit appears after every enemy is defeated. | When does the exit appear? | After all enemies are defeated | After the first enemy | At the start | After a timer | condition
+Build your base near water so crops grow faster. | Why build near water? | Crops grow faster | Mobs stay away from water | It looks better | Boats are free | cause
+Swap to your pistol when the rifle runs empty. | When do you switch to the pistol? | When the rifle is empty | At the start of the match | When you reload | When you crouch | condition
+The exit appears after every enemy is defeated. | When does the exit appear? | After all enemies are gone | After the first enemy is defeated | At the start | After a timer | condition
 Wear the frost armour or you will freeze outside. | What happens without frost armour? | You freeze | You move faster | You lose coins | Nothing happens | condition
 The secret room is behind the bookshelf upstairs. | Where is the secret room? | Behind the upstairs bookshelf | Under the stairs | In the basement | Behind the kitchen | detail
 Each match costs one ticket, even if you lose. | When do you pay a ticket? | Every match | Only when you lose | Only when you win | Never | condition
 @topic sports
 Our team needs one goal to tie the game. | What is the score situation? | Behind by one | Ahead by one | Tied | Behind by two | inference
-Players with a penalty must sit in the box. | Where does a penalized player go? | The penalty box | The bench | The locker room | The crease | instruction
-The quarterback throws after the receiver turns around. | When does the quarterback throw? | After the receiver turns | Before the snap | When the receiver falls | Right away | sequence
-Practice moves indoors whenever the field is frozen. | When does practice move inside? | When the field is frozen | When it is sunny | Every Friday | After games | condition
-Stretch your legs or you might pull a muscle. | Why stretch? | To avoid pulling a muscle | To run faster | To look ready | Because the coach watches | cause
+Players with a penalty must sit in the box. | Where does a penalized player go? | The penalty box | The bench | The locker room down the hall | The crease | instruction
+The quarterback throws after the receiver turns around. | When does the quarterback throw? | After the receiver turns | Before the snap | When the receiver falls down | Right away | sequence
+Practice moves indoors whenever the field is frozen. | When does practice move inside? | When the field is frozen | When it is sunny out | Every Friday | After games | condition
+Stretch your legs or you might pull a muscle. | Why stretch? | To avoid an injury | To run faster than everyone | To look ready | Because the coach watches | cause
 Defencemen should stay back during the power play. | What should defencemen do? | Stay back | Rush the net | Leave the ice | Take the faceoff | instruction
-The kicker cannot touch the ball twice in a row. | What is the kicker not allowed to do? | Touch it twice in a row | Kick it far | Kick it high | Kick it at all | negation
-The tournament starts Friday unless snow closes the arena. | What could stop Friday's start? | Snow closing the arena | A team quitting | Rain | A late bus | condition
-Grab the rebound and shoot before the goalie recovers. | When should you shoot? | Before the goalie recovers | After the goalie is set | After a pass | After the whistle | sequence
-The ski team trains early because the snow is firmer. | Why does the ski team train early? | The snow is firmer | It is quieter | It is warmer | The lift is free | cause
+The kicker cannot touch the ball twice in a row. | What is the kicker not allowed to do? | Touch it twice in a row | Kick it far down the field | Kick it high | Kick it at all | negation
+The tournament starts Friday unless snow closes the arena. | What could stop Friday's start? | Snow | A team quitting the tournament | Rain | A late bus | condition
+Grab the rebound and shoot before the goalie recovers. | When should you shoot? | Before the goalie recovers | After the goalie is set in the crease | After a pass | After the whistle | sequence
+The ski team trains early because the snow is firmer. | Why does the ski team train early? | Firmer snow | It is quieter on the hill | It is warmer | The lift is free | cause
 @topic outdoors
-Use turbo mode only on the steepest hills. | When should turbo be used? | On the steepest hills | All the time | On flat roads | Downhill | condition
+Use turbo mode only on the steepest hills. | When should turbo be used? | On the steepest hills | All the time | On flat roads in town | Downhill | condition
 The trail map shows bike paths in orange. | What colour are bike paths on the map? | Orange | Green | Blue | Black | detail
 Lift C is closed, so take Lift B instead. | Which lift should you take? | Lift B | Lift C | Lift A | No lift | instruction
 Lower your speed when the path gets narrow. | What should you do on a narrow path? | Slow down | Speed up | Stop pedalling | Turn around | instruction
-The battery lasts longer in warm weather. | When does the battery last longer? | In warm weather | In cold weather | At night | In the rain | condition
+The battery lasts longer in warm weather. | When does the battery last longer? | In warm weather | In cold weather | At night | When it is raining | condition
 Hikers must turn around by two in the afternoon. | What must hikers do by two? | Turn around | Reach the top | Eat lunch | Call home | instruction
-The upper runs open after the patrol checks them. | What happens before the upper runs open? | The patrol checks them | It snows | The lift starts | The lodge opens | sequence
-Ride on the right side so others can pass. | Why ride on the right? | So others can pass | It is faster | It is smoother | It is shady | cause
+The upper runs open after the patrol checks them. | What happens before the upper runs open? | The patrol checks them | It snows overnight | The lift starts | The lodge opens | sequence
+Ride on the right side so others can pass. | Why ride on the right? | So others can pass | It is faster for you | It is smoother | It is shady | cause
 Cold mornings make the trail icy until noon. | When is the trail icy? | Until noon | All day | Only at night | After lunch | detail
 The bike shop fixes flats but not motors. | What can the bike shop not fix? | Motors | Flat tires | Brakes | Chains | negation
 @topic everyday
 The download pauses whenever battery saver is on. | What stops the download? | Battery saver | Wi-Fi | The volume | Low storage | cause
-Bring your permission form signed by a parent. | What does the form need? | A parent's signature | Your signature | A teacher's name | A photo | detail
-The library closes early on Fridays and holidays. | When does the library close early? | Fridays and holidays | Every day | Mondays only | Weekends only | condition
-Your password must have at least eight characters. | What is required for the password? | At least eight characters | Exactly eight letters | Only numbers | Your name | detail
+Bring your permission form signed by a parent. | What does the form need? | A parent's signature | Your own signature | A teacher's name | A photo of you | detail
+The library closes early on Fridays and holidays. | When does the library close early? | Fridays and holidays | Every single day | Mondays only | Weekends only | condition
+Your password must have at least eight characters. | What is required for the password? | Eight or more characters | Exactly eight letters | Only numbers and symbols | Your name | detail
 Microwave the soup for two minutes, then stir it. | What do you do after microwaving? | Stir it | Eat it right away | Microwave it again | Freeze it | sequence
-The gym is closed, so the game moved outside. | Why did the game move outside? | The gym is closed | It is sunny | The gym is full | Fans asked | cause
-Do not open the app until the update finishes. | When can you open the app? | After the update finishes | During the update | Right now | Before the update | negation
+The gym is closed, so the game moved outside. | Why did the game move outside? | The gym is closed | It is sunny | The gym is too full | The fans asked for it | cause
+Do not open the app until the update finishes. | When can you open the app? | After the update | During the update | Right now, while it runs | Before the update | negation
 Parents can pick up students at the side door. | Where can students be picked up? | The side door | The front door | The gym | The bus loop | detail
 Your free trial ends unless you cancel by Monday. | How do you avoid being charged? | Cancel by Monday | Wait until Tuesday | Sign in again | Delete the app | condition
-Turn off your phone before the test begins. | When should your phone be off? | Before the test | After the test | During lunch | At home | sequence
+Turn off your phone before the test begins. | When should your phone be off? | Before the test | After the test is handed in | During lunch | At home | sequence
 @topic gaming
 The drop ship leaves once every squad is on board. | When does the ship leave? | When every squad is aboard | After one minute | When the first squad boards | At night | condition
 Your creature refuses to battle when it is hungry. | Why might a creature refuse to battle? | It is hungry | It is too strong | It is asleep | It is new | cause
 Sneak behind the guard instead of running past him. | How should you get past the guard? | Sneak behind him | Run past him | Fight him | Wait for him to leave | instruction
-The tower gives a reward only on your first visit. | When do you get the tower reward? | On your first visit | Every visit | After three visits | Never | condition
-Equip the parachute before you jump from the plane. | What must you do before jumping? | Equip the parachute | Open the map | Reload | Drop your loot | sequence
+The tower gives a reward only on your first visit. | When do you get the tower reward? | On your first visit | Every time you visit | After three visits | Never | condition
+Equip the parachute before you jump from the plane. | What must you do before jumping? | Equip the parachute | Open the map | Reload your weapon | Drop your loot | sequence
 Stone pickaxes can mine iron, but not diamond. | What can a stone pickaxe not mine? | Diamond | Iron | Stone | Coal | negation
 The vehicle only drives on roads marked yellow. | Where can the vehicle drive? | Yellow roads | Any road | Grass | White roads | condition
-Collect the coins quickly because they vanish soon. | Why collect coins quickly? | They disappear soon | They double later | Others want them | They are heavy | cause
-Press the lever, then run through the gate. | What do you do after pressing the lever? | Run through the gate | Press it again | Wait | Climb the wall | sequence
-Healing items do not work during the final round. | When can't you heal? | During the final round | In the first round | In the lobby | While walking | negation
+Collect the coins quickly because they vanish soon. | Why collect coins quickly? | They vanish | They double in value later | Others want them | They are heavy | cause
+Press the lever, then run through the gate. | What do you do after pressing the lever? | Run through the gate | Press it again | Wait for a guard | Climb the wall | sequence
+Healing items do not work during the final round. | When can't you heal? | In the final round | In the first round | In the lobby before the match | While walking | negation
 @topic sports
-Our goalie plays tonight, but the backup starts tomorrow. | Who starts tomorrow? | The backup goalie | Our usual goalie | The coach | Nobody | detail
-Football tryouts are for players who finished the forms. | Who can try out? | Players who finished the forms | Every player | Only seniors | Only last year's team | condition
+Our goalie plays tonight, but the backup starts tomorrow. | Who starts tomorrow? | The backup | Our usual goalie | The coach | Nobody is starting | detail
+Football tryouts are for players who finished the forms. | Who can try out? | Players with finished forms | Every player in the school | Only seniors | Only last year's team | condition
 The referee stopped play because a skate broke. | Why did play stop? | A skate broke | A fight started | A goal was scored | Time ran out | cause
-Hold the puck until your winger crosses the line. | When should you pass? | After your winger crosses the line | Right away | Before the line | Never | sequence
+Hold the puck until your winger crosses the line. | When should you pass? | After your winger crosses | Right away, as soon as you get it | Before the line | Never | sequence
 Snowboarders must stay out of the ski race area. | Where can't snowboarders go? | The race area | The lodge | The lift line | The beginner hill | negation
-The ball is spotted where the runner went out of bounds. | Where is the ball placed? | Where the runner went out | At midfield | At the goal line | Where the play started | detail
+The ball is spotted where the runner went out of bounds. | Where is the ball placed? | Where the runner went out | At midfield | At the goal line | Back where the play started | detail
 Teams switch ends after every period. | When do teams switch ends? | After every period | Once per game | At halftime only | Never | detail
 Wear shin pads or the referee will not let you play. | What happens without shin pads? | You cannot play | You get a penalty | Nothing | You play goalie | condition
 Shoot low because the goalie is tall. | Why shoot low? | The goalie is tall | The ice is rough | The net is short | The coach is watching | cause
 The bus for the away game leaves from the arena. | Where does the away bus leave from? | The arena | The school | The hotel | The coach's house | detail
 
 @topic everyday
-Feed the dog before you play any games. | What comes first? | Feeding the dog | Playing games | Walking the dog | Doing homework | sequence
-Keep the gate shut so the dog stays in. | Why keep the gate shut? | So the dog stays in | It is windy | To keep people out | It is broken | cause
-The charger is in the drawer, not the bag. | Where is the charger? | In the drawer | In the bag | On the desk | In the car | negation
+Feed the dog before you play any games. | What comes first? | Feeding the dog | Playing games | Walking the dog around the block | Doing homework | sequence
+Keep the gate shut so the dog stays in. | Why keep the gate shut? | To keep the dog in | It is windy | To keep people out of the yard | It is broken | cause
+The charger is in the drawer, not the bag. | Where is the charger? | In the drawer | In the bag | On the desk by the window | In the car | negation
 Bring a jacket because it might rain later. | Why bring a jacket? | It might rain | It is cold now | It is required | A friend asked | cause
 Only the top shelf has the hockey tape. | Where is the hockey tape? | The top shelf | The bottom shelf | Every shelf | The counter | detail
 ## band 3
 @topic gaming
-Once the alarm sounds, return to the elevator before the doors close. | What should you do when the alarm sounds? | Get back to the elevator | Hide behind the doors | Turn off the alarm | Wait for the guards | instruction
-The generator restores power, but only after both fuses are replaced. | What must happen before power returns? | Both fuses are replaced | One fuse is replaced | The alarm stops | The door opens | condition
+Once the alarm sounds, return to the elevator before the doors close. | What should you do when the alarm sounds? | Go back to the elevator | Hide behind the doors until it stops | Turn off the alarm | Wait for the guards | instruction
+The generator restores power, but only after both fuses are replaced. | What must happen before power returns? | Both fuses are replaced | One fuse is replaced | The alarm stops ringing | The door opens | condition
 Enemies cannot see you in tall grass unless you start shooting. | What gives away your position in the grass? | Shooting | Crouching | Standing still | Walking slowly | condition
-Your shield regenerates after five seconds without taking damage. | What makes the shield come back? | Avoiding damage for five seconds | Taking cover in water | Using a medkit | Reloading | condition
-If the timer reaches zero, the vault locks for the rest of the match. | What happens when the timer hits zero? | The vault stays locked | The vault opens | The match ends | You get more time | condition
-The courier will only accept the package if it has not been damaged. | When will the courier refuse the package? | If it is damaged | If it is late | If it is heavy | If it is wrapped | negation
+Your shield regenerates after five seconds without taking damage. | What makes the shield come back? | No damage for five seconds | Taking cover in deep water | Using a medkit | Reloading | condition
+If the timer reaches zero, the vault locks for the rest of the match. | What happens when the timer hits zero? | The vault locks | The vault opens for everyone | The match ends | You get more time | condition
+The courier will only accept the package if it has not been damaged. | When will the courier refuse the package? | If it is damaged | If it arrives late in the day | If it is heavy | If it is wrapped | negation
 Climbing the cliff is faster, although the path around it is safer. | What is the advantage of the path? | It is safer | It is faster | It is shorter | It has loot | detail
-The final boss becomes stronger every time a player is eliminated. | Why should your team avoid getting eliminated? | The boss gets stronger | You lose all loot | The match restarts | The map shrinks | inference
+The final boss becomes stronger every time a player is eliminated. | Why should your team avoid getting eliminated? | The boss gets stronger | You lose all of your loot | The match restarts | The map shrinks | inference
 Players who leave the match early will not receive any rewards. | What happens if you leave early? | You get no rewards | You lose your account | You get half rewards | Nothing changes | condition
-Farmland needs water within four blocks, or the crops will not grow. | Why might crops fail to grow? | No water nearby | Too much sun | Too many crops | Bad seeds | cause
+Farmland needs water within four blocks, or the crops will not grow. | Why might crops fail to grow? | No water nearby | Too much sun on the field | Too many crops | Bad seeds | cause
 Before entering the reactor, make sure your radiation suit is fully charged. | What should you check first? | That the suit is charged | That the door is open | That your weapon is loaded | That your team is ready | sequence
-The wizard teaches the fire spell only to players who return his staff. | How do you learn the fire spell? | Return the wizard's staff | Defeat the wizard | Pay the wizard | Reach level ten | condition
-Evolving your creature early makes it stronger but slower to level up. | What is the downside of evolving early? | It levels up slower | It becomes weaker | It cannot battle | It costs coins | detail
-Supply drops land near the centre, which is usually the most dangerous area. | Why is getting a supply drop risky? | It lands in a dangerous area | It is guarded by bosses | It explodes | It disappears quickly | inference
-Pressing the button twice cancels the order instead of confirming it. | What happens if you press twice? | The order is cancelled | The order is confirmed | Two orders are placed | Nothing happens | detail
+The wizard teaches the fire spell only to players who return his staff. | How do you learn the fire spell? | Return his staff | Defeat the wizard in a duel | Pay the wizard | Reach level ten | condition
+Evolving your creature early makes it stronger but slower to level up. | What is the downside of evolving early? | It levels up slower | It becomes weaker in battle | It cannot battle | It costs coins | detail
+Supply drops land near the centre, which is usually the most dangerous area. | Why is getting a supply drop risky? | It lands where it is dangerous | It is guarded by bosses | It explodes | It disappears quickly | inference
+Pressing the button twice cancels the order instead of confirming it. | What happens if you press twice? | It is cancelled | The order is confirmed | Two orders are placed at once | Nothing happens | detail
 You can carry the lantern or the shield, but not both at once. | What is the rule about the lantern and shield? | Only one at a time | Both together | Neither in caves | Lantern first, then shield | negation
-The ice bridge melts at sunrise, so cross it during the night. | Why cross at night? | The bridge melts at sunrise | It is darker | Guards sleep | The ice is thicker at noon | cause
-Rare items appear in the shop only during weekend events. | When can you find rare items in the shop? | During weekend events | Every day | On Mondays | After every match | condition
-Your teammates respawn at the flag you most recently captured. | Where do teammates respawn? | At the last captured flag | At the starting base | Anywhere | At the first flag | detail
+The ice bridge melts at sunrise, so cross it during the night. | Why cross at night? | It melts at sunrise | It is darker and safer from guards | Guards sleep | The ice is thicker at noon | cause
+Rare items appear in the shop only during weekend events. | When can you find rare items in the shop? | Weekend events | Every day of the week | On Mondays | After every match | condition
+Your teammates respawn at the flag you most recently captured. | Where do teammates respawn? | The last flag captured | At the starting base | Anywhere on the map | At the first flag | detail
 The guard dog wakes up if you walk instead of crouching. | How do you avoid waking the dog? | Crouch | Walk | Run | Jump | inference
 @topic sports
-A player who receives two penalties in one game must sit out the next game. | What happens after two penalties in a game? | Miss the next game | Pay a fine | Play defence | Nothing | condition
-The coach moved practice earlier because the arena hosts a concert tonight. | Why is practice earlier? | The arena has a concert | The coach is busy | The ice is bad | Players asked | cause
-After the snap, the receivers run their routes while the line protects the quarterback. | What does the line do after the snap? | Protect the quarterback | Run routes | Catch the ball | Kick the ball | sequence
-Skiers waiting in the lift line must remove their backpacks before boarding. | What must skiers do before boarding? | Take off backpacks | Take off skis | Buy a ticket | Fasten helmets | instruction
-If the score is still tied after overtime, the game goes to a shootout. | When is there a shootout? | When overtime ends tied | When one team leads | At the start | After every period | condition
-The goalie leaves the net for an extra attacker when the team is losing late. | When does the goalie leave the net? | Late in a game they are losing | At the start | When they are winning | During a penalty | condition
+A player who receives two penalties in one game must sit out the next game. | What happens after two penalties in a game? | Miss the next game | Pay a fine to the league | Play defence | Nothing | condition
+The coach moved practice earlier because the arena hosts a concert tonight. | Why is practice earlier? | A concert | The coach is busy tonight | The ice is bad | Players asked | cause
+After the snap, the receivers run their routes while the line protects the quarterback. | What does the line do after the snap? | Protect the quarterback | Run routes down the field | Catch the ball | Kick the ball | sequence
+Skiers waiting in the lift line must remove their backpacks before boarding. | What must skiers do before boarding? | Take off backpacks | Take off their skis and poles | Buy a ticket | Fasten helmets | instruction
+If the score is still tied after overtime, the game goes to a shootout. | When is there a shootout? | Still tied after overtime | When one team is leading | At the start | After every period | condition
+The goalie leaves the net for an extra attacker when the team is losing late. | When does the goalie leave the net? | Late in a game they are losing | At the start | When they are winning | During a penalty kill | condition
 Players cannot use the new turf field until the paint has completely dried. | What has to happen first? | The paint dries | The grass grows | The coach arrives | It rains | sequence
 Because the ball was intercepted, the defence now has possession. | Who has the ball now? | The defence | The offence | The referee | Nobody | inference
-Tape your stick blade so the puck does not slide off during passes. | Why tape the stick blade? | So the puck stays on it | So it looks new | So it is lighter | So it bends | cause
-Racers who miss a gate on the slalom course are disqualified from that run. | What happens if a racer misses a gate? | That run is disqualified | They lose a minute | They restart | Nothing | condition
+Tape your stick blade so the puck does not slide off during passes. | Why tape the stick blade? | So the puck stays on it | So it looks new | So it is lighter to carry | So it bends | cause
+Racers who miss a gate on the slalom course are disqualified from that run. | What happens if a racer misses a gate? | The run is disqualified | They lose one minute | They restart from the top | Nothing | condition
 @topic outdoors
-The bike switches to walk-assist mode when you hold the minus button. | How do you start walk-assist? | Hold the minus button | Tap the plus button | Pedal backwards | Turn the bike off | instruction
-Avalanche danger is high, so the backcountry gates will stay closed today. | Why are the gates closed? | Avalanche danger | Too little snow | It is too warm | Staff are absent | cause
-Riders under sixteen must wear a helmet on every trail in the park. | Who must wear a helmet everywhere? | Riders under sixteen | Every rider | Only adults | Only racers | condition
+The bike switches to walk-assist mode when you hold the minus button. | How do you start walk-assist? | Hold minus | Tap the plus button twice | Pedal backwards | Turn the bike off | instruction
+Avalanche danger is high, so the backcountry gates will stay closed today. | Why are the gates closed? | Avalanche danger | There is too little snow | It is too warm | Staff are absent | cause
+Riders under sixteen must wear a helmet on every trail in the park. | Who must wear a helmet everywhere? | Riders under sixteen | Every rider in the park | Only adults | Only racers | condition
 The lake looks frozen, but the ice near the dock is too thin to walk on. | Where is the ice unsafe? | Near the dock | In the middle | Everywhere | Nowhere | detail
-Once the battery drops below ten percent, the motor shuts off to protect it. | When does the motor shut off? | Below ten percent battery | At full battery | Going uphill | When it rains | condition
-The gondola stops running an hour before sunset during winter. | When does the gondola stop in winter? | An hour before sunset | At sunset | At midnight | At noon | detail
-Hikers should carry bear spray because bears were seen near the creek. | Why carry bear spray? | Bears were seen nearby | It is required by law | It keeps bugs away | It is cheap | cause
+Once the battery drops below ten percent, the motor shuts off to protect it. | When does the motor shut off? | Below ten percent | At full battery | Going up a steep hill | When it rains | condition
+The gondola stops running an hour before sunset during winter. | When does the gondola stop in winter? | An hour before sunset | At sunset | At midnight | At noon, every single day | detail
+Hikers should carry bear spray because bears were seen near the creek. | Why carry bear spray? | Bears were seen | It is required by law in all parks | It keeps bugs away | It is cheap | cause
 The groomed runs are marked with a snowflake on the trail board. | How are groomed runs marked? | With a snowflake | With a star | With a red dot | They are not marked | detail
 Riders must stay off the trail after rain to prevent damage. | When should riders stay off the trail? | After rain | On weekends | In the morning | During races | condition
 The rental shop needs your boot size before they can set the bindings. | What does the shop need first? | Your boot size | Your height | Your helmet | Your lift ticket | sequence
@@ -221,120 +221,120 @@ The pharmacy will text you when the prescription is ready to pick up. | How will
 Students who forget their gym clothes will walk the track instead. | What happens if you forget gym clothes? | You walk the track | You go home | You lose marks | You sit out silently | condition
 Unless you save the file, your changes will be lost when you close the app. | How do you keep your changes? | Save the file | Close the app | Restart the device | Wait a minute | condition
 The game is free to download, but some levels must be purchased. | What costs money? | Some levels | The download | Every level | Nothing | detail
-Return library books by Friday or you cannot borrow new ones. | What happens if books are late? | You cannot borrow new ones | You pay nothing | You get a warning only | You lose your card | condition
-The washing machine stops if the door is opened during the cycle. | What stops the machine? | Opening the door | Pressing start | Adding soap | Closing the lid | cause
+Return library books by Friday or you cannot borrow new ones. | What happens if books are late? | No new books | You pay nothing at all | You get a warning only | You lose your card | condition
+The washing machine stops if the door is opened during the cycle. | What stops the machine? | Opening the door | Pressing start | Adding soap | Closing the lid too hard | cause
 Your phone backs up photos automatically, but only when connected to Wi-Fi. | When do photos back up? | On Wi-Fi | Always | Never | Only when charging | condition
 Students must show their bus pass before they are allowed to board. | When do you show the bus pass? | Before boarding | After sitting down | When getting off | Only if asked | sequence
-The bakery sells out of cinnamon buns early, so go before nine. | Why go before nine? | The buns sell out | It opens at nine | It is quieter | Prices go up | cause
+The bakery sells out of cinnamon buns early, so go before nine. | Why go before nine? | The buns sell out | It opens at nine | It is quieter | The prices go up after nine | cause
 @topic gaming
-Capturing all three flags ends the round, even if time remains. | What ends the round early? | Capturing all three flags | Losing a player | Reaching the timer | Finding the key | condition
-The healing station works for anyone except players who just respawned. | Who cannot use the healing station? | Players who just respawned | Low-health players | Teammates | Medics | negation
-Build the furnace first because tools need melted iron to craft. | Why build the furnace first? | Tools need melted iron | Furnaces give light | Furnaces are cheap | It keeps mobs away | cause
-Your creature learns a new move every time it wins three battles in a row. | How does a creature learn a new move? | Win three battles in a row | Lose a battle | Eat a berry | Reach level five | condition
+Capturing all three flags ends the round, even if time remains. | What ends the round early? | Taking all three flags | Losing a player | Reaching the end of the timer | Finding the key | condition
+The healing station works for anyone except players who just respawned. | Who cannot use the healing station? | Just-respawned players | Players with low health | Teammates | Medics | negation
+Build the furnace first because tools need melted iron to craft. | Why build the furnace first? | Tools need melted iron | Furnaces give light at night | Furnaces are cheap | It keeps mobs away | cause
+Your creature learns a new move every time it wins three battles in a row. | How does a creature learn a new move? | Win three in a row | Lose a battle | Eat a berry | Reach level five | condition
 If you take the side tunnel, you will skip the boss but miss the treasure. | What do you give up by taking the side tunnel? | The treasure | The boss fight | Time | Your health | detail
-Enemy snipers are positioned on the rooftops facing the river. | Where are the snipers? | On the rooftops facing the river | By the bridge | In the trees | Underground | detail
-The doors stay locked until every player in the lobby presses ready. | What unlocks the doors? | Everyone pressing ready | The host pressing start | A key | A timer | condition
-Swimming in deep water slowly drains your stamina bar. | What drains stamina? | Swimming in deep water | Standing on land | Eating | Sleeping | cause
+Enemy snipers are positioned on the rooftops facing the river. | Where are the snipers? | On the rooftops | By the bridge over the river | In the trees | Underground | detail
+The doors stay locked until every player in the lobby presses ready. | What unlocks the doors? | Everyone pressing ready | The host pressing start | A key | A timer running out | condition
+Swimming in deep water slowly drains your stamina bar. | What drains stamina? | Deep water | Standing on land | Eating | Sleeping | cause
 Golden apples restore health but make you slower for ten seconds. | What is the side effect of golden apples? | You slow down | You lose health | You fall asleep | You glow | detail
-Cross the river only where the stepping stones are marked with chalk. | Where should you cross the river? | At the chalk-marked stones | Anywhere | By swimming | At the bridge | instruction
+Cross the river only where the stepping stones are marked with chalk. | Where should you cross the river? | At the chalk marks | Anywhere along the bank | By swimming across | At the bridge | instruction
 @topic sports
 Since the starting quarterback is injured, the rookie will play the second half. | Who plays the second half? | The rookie | The injured starter | The coach | Nobody | inference
 Hockey players must change lines quickly to avoid a too-many-men penalty. | Why change lines quickly? | To avoid a penalty | To score faster | To rest the goalie | To impress fans | cause
-The finish line timer starts as soon as the skier leaves the gate. | When does the timer start? | When the skier leaves the gate | At the finish | Halfway down | When the skier lands | detail
+The finish line timer starts as soon as the skier leaves the gate. | When does the timer start? | When the skier leaves the gate | At the finish | Halfway down the course | When the skier lands | detail
 Only the team captain may speak to the referee about a call. | Who may talk to the referee? | The captain | Any player | Parents | The goalie | negation
 Our team plays the winner of tonight's game in the final on Sunday. | Who will our team face Sunday? | Tonight's winner | Tonight's loser | Last year's champion | Nobody yet | inference
-Players should drink water during breaks, even if they do not feel thirsty. | When should players drink water? | During breaks, even if not thirsty | Only when thirsty | After the game | Never during play | instruction
+Players should drink water during breaks, even if they do not feel thirsty. | When should players drink water? | During breaks | Only when they feel thirsty | After the game | Never during play | instruction
 The puck is dropped at centre ice after every goal. | Where is the puck dropped after a goal? | Centre ice | In the scoring zone | At the bench | Behind the net | detail
 Because the wind is strong, the kicker will aim slightly to the left. | Why aim left? | The wind is strong | The goalpost is bent | The field is wet | The coach said so | cause
-The ski jump is closed to everyone who has not passed the safety course. | Who can use the ski jump? | People who passed the safety course | Everyone | Only racers | Only coaches | condition
-The second-period penalty carries over into the third period. | What happens to the penalty at the end of the second? | It continues into the third | It is cancelled | It doubles | It restarts | detail
+The ski jump is closed to everyone who has not passed the safety course. | Who can use the ski jump? | Those who passed the course | Everyone at the resort | Only racers | Only coaches | condition
+The second-period penalty carries over into the third period. | What happens to the penalty at the end of the second? | It continues | It is cancelled | It doubles | It restarts from the beginning | detail
 
 @topic everyday
 Snacks are allowed in the lounge but not in the computer room. | Where are snacks not allowed? | The computer room | The lounge | The hallway | The cafeteria | negation
 Wait for the green light before crossing the bike lane. | When should you cross? | When the light is green | When it is red | Right away | When it flashes | condition
 The rink canteen takes cards only, so leave your coins at home. | How do you pay at the canteen? | With a card | With coins | With a phone app only | It is free | detail
-Charge the controller overnight because the game launches tomorrow morning. | Why charge it overnight? | The game launches in the morning | The battery is new | It needs an update | To save power | cause
+Charge the controller overnight because the game launches tomorrow morning. | Why charge it overnight? | It launches in the morning | The battery is brand new | It needs an update | To save power | cause
 Practice jerseys are white, while game jerseys are red and black. | What colour are practice jerseys? | White | Red | Black | Red and black | detail
 ## band 4
 @topic gaming
-You can repair the vehicle at the garage, but only after the generator has been switched off. | What must happen before repairing the vehicle? | The generator is switched off | The garage is unlocked | The vehicle is refuelled | The alarm is triggered | condition
-Players who open the cargo crate before the countdown ends will trigger the alarm for the entire team. | What happens if you open the crate early? | The alarm goes off for the team | You get extra loot | The countdown restarts | Only you are spotted | condition
-The rescue helicopter will wait for two minutes, so get every injured teammate to the landing pad first. | What is the priority before the helicopter leaves? | Bring injured teammates to the pad | Look for loot | Repair the helicopter | Defend the base | inference
-Although the shortcut through the mine saves time, the tunnels collapse if more than two players enter together. | What is the risk of the mine shortcut? | It collapses with more than two players | It takes longer | It has no exit | It is very dark | condition
-Your stamina recovers only while standing still, so plan your sprints between pieces of cover. | Why plan sprints between cover? | Stamina recovers only when still | Cover gives coins | Sprinting is louder in the open | Cover heals you | inference
-Unless every pressure plate is held down at the same time, the vault door will close again. | What keeps the vault door open? | All plates held at once | One plate held | Plates pressed in order | A single key | condition
-The merchant gives a discount to players who have completed his quest, but only on weapons. | Who gets a weapon discount? | Players who completed his quest | Every new player | Players with many coins | High-level players only | condition
-The ghost ship appears on the horizon after midnight, but it disappears if you sail toward it with lights on. | How should you approach the ghost ship? | With your lights off | With lights on | At noon | From the shore | inference
-Your creature will refuse orders if its friendship level drops below three after losing battles. | Why might a creature refuse orders? | Its friendship level fell below three | It is too strong | It is asleep | It is hungry | cause
-Fast travel is disabled while enemies are nearby, so clear the area before trying to leave. | What prevents fast travel? | Nearby enemies | Low health | Night time | Full inventory | cause
+You can repair the vehicle at the garage, but only after the generator has been switched off. | What must happen before repairing the vehicle? | The generator is off | The garage is unlocked | The vehicle is refuelled first | The alarm is triggered | condition
+Players who open the cargo crate before the countdown ends will trigger the alarm for the entire team. | What happens if you open the crate early? | The alarm goes off | You get extra loot from the crate | The countdown restarts | Only you are spotted | condition
+The rescue helicopter will wait for two minutes, so get every injured teammate to the landing pad first. | What is the priority before the helicopter leaves? | Get the injured to the pad | Look for loot | Repair the helicopter before it leaves | Defend the base | inference
+Although the shortcut through the mine saves time, the tunnels collapse if more than two players enter together. | What is the risk of the mine shortcut? | Too many players collapse it | It takes longer than the main road | It has no exit | It is very dark | condition
+Your stamina recovers only while standing still, so plan your sprints between pieces of cover. | Why plan sprints between cover? | Stamina only recovers when still | Cover gives coins | Sprinting is louder out in the open | Cover heals you | inference
+Unless every pressure plate is held down at the same time, the vault door will close again. | What keeps the vault door open? | All plates held at once | One plate held down | Plates pressed in the right order | A single key | condition
+The merchant gives a discount to players who have completed his quest, but only on weapons. | Who gets a weapon discount? | Players who did his quest | Every new player who visits | Players with many coins | High-level players only | condition
+The ghost ship appears on the horizon after midnight, but it disappears if you sail toward it with lights on. | How should you approach the ghost ship? | Lights off | With all of your lights on | At noon | From the shore | inference
+Your creature will refuse orders if its friendship level drops below three after losing battles. | Why might a creature refuse orders? | Low friendship | It is too strong for you | It is asleep | It is hungry | cause
+Fast travel is disabled while enemies are nearby, so clear the area before trying to leave. | What prevents fast travel? | Nearby enemies | Low health | Night time | A full inventory of loot | cause
 The extraction point moved north after the storm, and the old landing zone is now flooded. | Why should you not go to the old landing zone? | It is flooded | It is guarded | It is too far | It is closed for repairs | inference
-Crafting the bridge requires twelve planks, which means you will need to chop at least three more trees. | How many more trees must you chop? | At least three | Twelve | One | None | inference
-Teammates who are downed in the water cannot be revived until someone pulls them onto land. | How do you revive a teammate downed in water? | Pull them onto land first | Revive them in the water | Use a medkit | Wait for them to float | sequence
-Defeating the boss without using any healing items unlocks a hidden achievement. | How do you get the hidden achievement? | Beat the boss without healing items | Beat the boss quickly | Use many potions | Lose to the boss | condition
-Ammo crates refill every five minutes, but only if no player is standing within ten metres. | When does an ammo crate refill? | When nobody is within ten metres | Every minute | When you stand next to it | After the match | condition
-Choosing the stealth path means you cannot use explosives until you reach the control room. | When can stealth players use explosives? | After reaching the control room | Right away | Never | After the first guard | condition
-The fortress gate can be opened from the inside, so one player should sneak in through the sewer. | Why should a player use the sewer? | To open the gate from inside | To find treasure | To escape | To hide from the storm | inference
-After you plant the beacon, enemies will know your location for thirty seconds. | What is the drawback of planting the beacon? | Enemies see your location | You lose health | You drop your weapon | The match ends | cause
-Gear dropped by eliminated players disappears after two minutes unless a teammate picks it up. | How do you keep dropped gear? | A teammate picks it up | Wait two minutes | Eliminate more players | Nothing works | condition
-Since the drawbridge only lowers when the moon is full, you will need to return in four in-game days. | Why come back later? | The drawbridge needs a full moon | The shop is closed | The boss is asleep | It is raining | cause
+Crafting the bridge requires twelve planks, which means you will need to chop at least three more trees. | How many more trees must you chop? | Three | Twelve | One | None | inference
+Teammates who are downed in the water cannot be revived until someone pulls them onto land. | How do you revive a teammate downed in water? | Pull them onto land | Revive them in the water | Use a medkit from your bag | Wait for them to float | sequence
+Defeating the boss without using any healing items unlocks a hidden achievement. | How do you get the hidden achievement? | Win with no healing items | Beat the boss as fast as you can | Use many potions | Lose to the boss | condition
+Ammo crates refill every five minutes, but only if no player is standing within ten metres. | When does an ammo crate refill? | When nobody is close | Every single minute | When you stand right next to it | After the match | condition
+Choosing the stealth path means you cannot use explosives until you reach the control room. | When can stealth players use explosives? | In the control room | Right away, at the start | Never | After the first guard | condition
+The fortress gate can be opened from the inside, so one player should sneak in through the sewer. | Why should a player use the sewer? | To open the gate | To find treasure in the tunnels | To escape | To hide from the storm | inference
+After you plant the beacon, enemies will know your location for thirty seconds. | What is the drawback of planting the beacon? | Enemies see you | You lose some health | You drop your weapon | The match ends | cause
+Gear dropped by eliminated players disappears after two minutes unless a teammate picks it up. | How do you keep dropped gear? | A teammate grabs it | Wait the full two minutes | Eliminate more players | Nothing works | condition
+Since the drawbridge only lowers when the moon is full, you will need to return in four in-game days. | Why come back later? | It needs a full moon | The shop is closed for the night | The boss is asleep | It is raining | cause
 @topic sports
-If a player shoots the puck over the glass from their own zone, the referee will call a delay-of-game penalty. | What gets a delay-of-game penalty? | Shooting it over the glass from your own zone | Shooting at the goalie | Passing backwards | Icing the puck | condition
-The coach decided to go for it on fourth down because the punter was injured during warm-ups. | Why did the coach go for it? | The punter was hurt | The wind was strong | The team was ahead | Time ran out | cause
-Skiers who fall during the race can continue, but they must pass through every gate they missed. | What must a fallen skier do to continue? | Go through every missed gate | Start over | Leave the course | Wait for help | condition
+If a player shoots the puck over the glass from their own zone, the referee will call a delay-of-game penalty. | What gets a delay-of-game penalty? | Shooting it over the glass from your end | Shooting at the goalie | Passing backwards | Icing the puck | condition
+The coach decided to go for it on fourth down because the punter was injured during warm-ups. | Why did the coach go for it? | The punter was hurt | The wind was blowing too hard to kick | The team was ahead | Time ran out | cause
+Skiers who fall during the race can continue, but they must pass through every gate they missed. | What must a fallen skier do to continue? | Pass every missed gate | Start over | Leave the course | Wait for help from the patrol | condition
 Because tonight's game was postponed, the team will practise tomorrow morning instead of resting. | What changed for tomorrow morning? | The team will practise | The team will rest | The game will be played | Nothing | inference
 Players are allowed to return to the ice only after the trainer confirms they are not concussed. | Who decides if a player can return? | The trainer | The player | The coach | The referee | detail
-Although our team outshot theirs by twenty, their goalie stopped everything and they won one to nothing. | Why did our team lose? | Their goalie stopped every shot | We shot too little | We had penalties | Our goalie was hurt | inference
-The receiver must have both feet inbounds when catching the ball, or the pass is ruled incomplete. | When is a catch incomplete? | When both feet are not inbounds | When caught with one hand | When the receiver falls | When it is too high | condition
-Snowboarders may use the terrain park only after the morning inspection is posted at the entrance. | When can snowboarders use the terrain park? | After the inspection is posted | At opening time | Whenever it snows | After lunch only | sequence
-The championship will be decided by goal difference if both teams finish with the same number of points. | How is a tie in points broken? | Goal difference | A coin toss | A replay | Shootout only | condition
-Players who skip the fitness test will not be considered for the travel team this season. | What happens if you skip the fitness test? | You cannot make the travel team | You do it next week | You play goalie | Nothing | condition
+Although our team outshot theirs by twenty, their goalie stopped everything and they won one to nothing. | Why did our team lose? | Their goalie | We did not shoot enough times | We took too many penalties | Our goalie was hurt | inference
+The receiver must have both feet inbounds when catching the ball, or the pass is ruled incomplete. | When is a catch incomplete? | Both feet not inbounds | When caught with only one hand | When the receiver falls | When it is too high | condition
+Snowboarders may use the terrain park only after the morning inspection is posted at the entrance. | When can snowboarders use the terrain park? | After the inspection | At opening time | Whenever it snows | After lunch only | sequence
+The championship will be decided by goal difference if both teams finish with the same number of points. | How is a tie in points broken? | Goal difference | A coin toss at centre ice | A replay | Shootout only | condition
+Players who skip the fitness test will not be considered for the travel team this season. | What happens if you skip the fitness test? | No travel team | You do it next week instead | You play goalie | Nothing | condition
 @topic outdoors
-When the temperature drops below freezing, the battery will report less range than it actually has left. | What happens to the range display in the cold? | It shows less range than real | It shows more range | It turns off | It stays accurate | detail
-Visibility on the upper mountain is poor, so ski patrol recommends staying below the mid-station until noon. | Where should skiers stay until noon? | Below the mid-station | At the summit | In the lodge | On the upper mountain | instruction
+When the temperature drops below freezing, the battery will report less range than it actually has left. | What happens to the range display in the cold? | It shows too little range | It shows more range than you have | It turns off | It stays accurate | detail
+Visibility on the upper mountain is poor, so ski patrol recommends staying below the mid-station until noon. | Where should skiers stay until noon? | Below the mid-station | At the summit | In the lodge | On the upper mountain runs | instruction
 The trail is open to e-bikes on weekdays, but on weekends it is reserved for hikers and horses. | When can e-bikes use the trail? | On weekdays | On weekends | Every day | Never | condition
-If you hear thunder, leave the ridge immediately because lightning strikes the highest points first. | Why leave the ridge? | Lightning hits high points first | It gets windy | The trail floods | It gets dark | cause
-The rental bikes must be returned with at least half a charge, or an extra fee is added. | How do you avoid the extra fee? | Return it at least half charged | Return it early | Clean the bike | Return it empty | condition
-Because fresh snow has covered the trail markers, guided groups will use the lower route today. | Why use the lower route? | Snow covered the markers | The lift is closed | It is shorter | Bears were seen | cause
-Pedal-assist adds power only while you are pedalling, so coasting downhill does not drain the battery. | When does pedal-assist use power? | Only while pedalling | All the time | Only downhill | Only when braking | detail
+If you hear thunder, leave the ridge immediately because lightning strikes the highest points first. | Why leave the ridge? | Lightning hits high points | It gets windy | The trail floods | It gets dark | cause
+The rental bikes must be returned with at least half a charge, or an extra fee is added. | How do you avoid the extra fee? | Half charged or more | Return it early in the day | Clean the bike | Return it empty | condition
+Because fresh snow has covered the trail markers, guided groups will use the lower route today. | Why use the lower route? | Hidden markers | The lift is closed for repairs | It is shorter | Bears were seen | cause
+Pedal-assist adds power only while you are pedalling, so coasting downhill does not drain the battery. | When does pedal-assist use power? | Only while pedalling | All the time | Only going downhill | Only when braking | detail
 The park requires campers to store all food in the lockers, not inside their tents. | Where must food be stored? | In the lockers | In the tents | In cars | On the picnic tables | negation
-Unless the wind drops below forty kilometres an hour, the chairlift will stay on hold. | What has to happen for the lift to run? | The wind has to calm down | More snow must fall | The sun must come out | Staff must arrive | condition
-Riders should lower their seat before steep descents to keep their weight back and stay in control. | Why lower the seat before descents? | To keep weight back and stay in control | To pedal faster | To save battery | To look cool | cause
+Unless the wind drops below forty kilometres an hour, the chairlift will stay on hold. | What has to happen for the lift to run? | Calmer wind | More snow must fall on the runs | The sun must come out | Staff must arrive | condition
+Riders should lower their seat before steep descents to keep their weight back and stay in control. | Why lower the seat before descents? | Better control | To pedal faster | To save battery on the way down | To look cool | cause
 @topic everyday
-Your phone will not install the update until it has at least five gigabytes of free storage. | What blocks the update? | Not enough free storage | Low battery | No Wi-Fi | An old case | condition
+Your phone will not install the update until it has at least five gigabytes of free storage. | What blocks the update? | Low storage | Low battery | No Wi-Fi | An old case on the phone | condition
 The field trip bus leaves at eight, so students who arrive late will stay at school with another class. | What happens to late students? | They stay at school | They take another bus | They go home | The bus waits | condition
-Because the account was signed in on a new device, a verification code was sent to your email. | Why was a code sent? | The account was used on a new device | You forgot your password | The app updated | You asked for one | cause
-The coupon applies to orders over twenty dollars, excluding the cost of delivery. | What counts toward the twenty dollars? | The items, not delivery | Delivery only | Items and delivery | Nothing | negation
-If the smoke alarm chirps every minute, the battery needs to be replaced rather than the whole alarm. | What does a chirping alarm need? | A new battery | A new alarm | To be reset | Nothing | inference
-Students may use calculators on the second half of the test but not the first. | When can calculators be used? | On the second half | On the first half | The whole test | Never | negation
-Messages from unknown numbers go to a separate folder, so check it if you are expecting a delivery text. | Where could a delivery text end up? | The unknown-numbers folder | The trash | Your email | Nowhere | inference
-The pool reopens next week after the cleaning, and swim team practice will move to Thursday. | What happens to swim practice? | It moves to Thursday | It is cancelled | It stays the same | It moves outside | detail
+Because the account was signed in on a new device, a verification code was sent to your email. | Why was a code sent? | A new device | You forgot your password last week | The app updated | You asked for one | cause
+The coupon applies to orders over twenty dollars, excluding the cost of delivery. | What counts toward the twenty dollars? | The items | Delivery only | Items and delivery together | Nothing | negation
+If the smoke alarm chirps every minute, the battery needs to be replaced rather than the whole alarm. | What does a chirping alarm need? | A new battery | A brand new alarm | To be reset | Nothing | inference
+Students may use calculators on the second half of the test but not the first. | When can calculators be used? | The second half | The first half | The whole test | Never | negation
+Messages from unknown numbers go to a separate folder, so check it if you are expecting a delivery text. | Where could a delivery text end up? | The unknown-numbers folder | The trash | Your email inbox | Nowhere | inference
+The pool reopens next week after the cleaning, and swim team practice will move to Thursday. | What happens to swim practice? | It moves to Thursday | It is cancelled for the month | It stays the same | It moves outside | detail
 Even though the store opens at nine, the pharmacy counter inside does not open until ten. | When can you use the pharmacy counter? | At ten | At nine | At eight | At noon | detail
-Leaving the fridge door open for more than a minute will set off a beeping alarm. | What sets off the fridge alarm? | Leaving the door open over a minute | Closing the door hard | Putting in hot food | Unplugging it | cause
+Leaving the fridge door open for more than a minute will set off a beeping alarm. | What sets off the fridge alarm? | An open door | Closing the door too hard | Putting in hot food | Unplugging it | cause
 @topic gaming
 Players who join a squad after the match starts will spawn at the base instead of the drop zone. | Where do late joiners spawn? | At the base | At the drop zone | Anywhere | With their squad | condition
-Selling an item back to the shop returns only half of what you originally paid for it. | How much do you get back when selling? | Half the price | The full price | Nothing | Double | detail
-The control room lights turn red when the reactor overheats, which gives you about a minute to escape. | What do red lights in the control room mean? | The reactor is overheating | The door is open | You won | Power is off | inference
+Selling an item back to the shop returns only half of what you originally paid for it. | How much do you get back when selling? | Half | The full price you paid | Nothing | Double | detail
+The control room lights turn red when the reactor overheats, which gives you about a minute to escape. | What do red lights in the control room mean? | Overheating | The door is open | You won the level | Power is off | inference
 Unless your team holds both towers, the enemy will continue earning points every ten seconds. | How do you stop enemy points? | Hold both towers | Hold one tower | Defeat their captain | Wait for the timer | condition
-The cave entrance is hidden behind the waterfall and can only be reached by swimming upstream. | How do you get to the cave? | Swim upstream to the waterfall | Climb the cliff | Dig down | Use the bridge | detail
+The cave entrance is hidden behind the waterfall and can only be reached by swimming upstream. | How do you get to the cave? | Swim upstream | Climb the cliff beside the falls | Dig down | Use the bridge | detail
 Your mount will flee if you attack while riding, so dismount before starting a fight. | What should you do before fighting? | Get off your mount | Attack from the mount | Feed your mount | Call your mount | sequence
-Night raids give double rewards, but enemies also deal twice as much damage. | What is the risk of night raids? | Enemies deal double damage | Rewards are halved | You cannot heal | The map is smaller | detail
-The puzzle resets whenever someone steps off the platform before the final symbol lights up. | What resets the puzzle? | Stepping off before the last symbol | Standing too long | Touching a symbol | Jumping | condition
-Upgrading your backpack lets you carry more, but it makes you easier for enemies to spot. | What is the downside of a bigger backpack? | You are easier to spot | You move slower | It costs health | You cannot sprint | detail
-Your squad wins the bonus only if nobody is eliminated before the final circle closes. | How does the squad get the bonus? | Nobody is eliminated before the final circle | One player survives | You get the most eliminations | You land first | condition
+Night raids give double rewards, but enemies also deal twice as much damage. | What is the risk of night raids? | Double damage | Rewards are cut in half | You cannot heal | The map is smaller | detail
+The puzzle resets whenever someone steps off the platform before the final symbol lights up. | What resets the puzzle? | Stepping off too early | Standing still for too long | Touching a symbol | Jumping | condition
+Upgrading your backpack lets you carry more, but it makes you easier for enemies to spot. | What is the downside of a bigger backpack? | You are easier to spot | You move a lot slower | It costs health | You cannot sprint | detail
+Your squad wins the bonus only if nobody is eliminated before the final circle closes. | How does the squad get the bonus? | Nobody is eliminated early | One player survives to the end | You get the most eliminations | You land first | condition
 @topic sports
-The team that loses the coin toss chooses which end of the field to defend. | What does the coin-toss loser choose? | Which end to defend | Who kicks off | Who gets the ball | Nothing | detail
+The team that loses the coin toss chooses which end of the field to defend. | What does the coin-toss loser choose? | Which end to defend | Who kicks off to start the game | Who gets the ball | Nothing | detail
 Since three players are sick, the junior team will lend us two skaters for Saturday's game. | Why are juniors joining Saturday? | Three players are sick | They asked to | They are better | It is a tournament rule | cause
-Race officials will postpone the downhill event if the fog does not lift by eleven. | What could postpone the downhill? | Fog that stays past eleven | Too much snow | High winds at noon | Too few racers | condition
-A goal does not count if the puck was kicked into the net with a deliberate motion. | When is a goal not allowed? | When the puck is kicked in on purpose | When it hits a skate by accident | When it is a slapshot | When it is a rebound | negation
+Race officials will postpone the downhill event if the fog does not lift by eleven. | What could postpone the downhill? | Fog | Too much snow overnight | High winds at noon | Too few racers | condition
+A goal does not count if the puck was kicked into the net with a deliberate motion. | When is a goal not allowed? | When it is kicked in on purpose | When it hits a skate by accident | When it is a slapshot | When it is a rebound | negation
 The offence has a minute left, so they will throw short passes toward the sideline to stop the clock. | Why throw toward the sideline? | To stop the clock | To avoid the wind | To trick the defence | To rest players | inference
-Players who are late for the bus must find their own ride to the tournament. | What happens if you miss the bus? | You find your own ride | The bus waits | You skip the game | The coach drives you | condition
-The relay team will be disqualified if a runner leaves the zone before receiving the baton. | What disqualifies the relay team? | Leaving the zone before getting the baton | Dropping the baton | Running too slowly | Changing the order | condition
-Because the ice was resurfaced late, warm-ups will be shortened to five minutes. | Why are warm-ups shorter? | The ice was resurfaced late | The game is longer | Players are tired | The referee asked | cause
-The skier with the fastest combined time from both runs wins the gold medal. | How is the gold medal winner chosen? | Fastest combined time over both runs | Fastest first run | Fastest second run | Best style | detail
-Spectators sitting behind the net must stay alert because pucks can deflect over the glass. | Why should fans behind the net pay attention? | Pucks can fly over the glass | The view is poor | It is noisy | The seats are wet | cause
+Players who are late for the bus must find their own ride to the tournament. | What happens if you miss the bus? | Find your own ride | The bus waits for you | You skip the game | The coach drives you | condition
+The relay team will be disqualified if a runner leaves the zone before receiving the baton. | What disqualifies the relay team? | Leaving the zone early | Dropping the baton | Running too slowly | Changing the running order | condition
+Because the ice was resurfaced late, warm-ups will be shortened to five minutes. | Why are warm-ups shorter? | Late resurfacing | The game is longer than usual | Players are tired | The referee asked | cause
+The skier with the fastest combined time from both runs wins the gold medal. | How is the gold medal winner chosen? | Best combined time | Fastest first run | Fastest second run | Best style on the course | detail
+Spectators sitting behind the net must stay alert because pucks can deflect over the glass. | Why should fans behind the net pay attention? | Pucks can fly over | The view is poor from back there | It is noisy | The seats are wet | cause
 @topic everyday
-The library computers shut down at closing time, so save your work to a drive before eight. | Why save your work before eight? | The computers shut down then | The drive fills up | The internet stops | Someone needs it | cause
-Customers who return an item without the receipt will receive store credit instead of cash. | What do you get back without a receipt? | Store credit | Cash | Nothing | A new item | condition
-The volunteer shift begins at noon, but everyone must sign in at the front desk first. | What must volunteers do before the shift? | Sign in at the front desk | Eat lunch | Change clothes | Call the manager | sequence
-Because the road is under construction, the bus will stop one block farther north this month. | Where does the bus stop this month? | One block farther north | At the usual stop | One block south | It does not stop | detail
-The new game update fixes the crashing problem but removes the old practice map. | What does the update remove? | The old practice map | The crash fix | New levels | Your progress | detail
+The library computers shut down at closing time, so save your work to a drive before eight. | Why save your work before eight? | The computers shut down | The drive fills up | The internet stops working at eight | Someone needs it | cause
+Customers who return an item without the receipt will receive store credit instead of cash. | What do you get back without a receipt? | Store credit | Cash | Nothing | A new item of the same kind | condition
+The volunteer shift begins at noon, but everyone must sign in at the front desk first. | What must volunteers do before the shift? | Sign in | Eat lunch | Change clothes | Call the manager on duty | sequence
+Because the road is under construction, the bus will stop one block farther north this month. | Where does the bus stop this month? | One block north | At the usual stop | One block south | It does not stop there at all | detail
+The new game update fixes the crashing problem but removes the old practice map. | What does the update remove? | The old practice map | The crash fix | New levels | Your saved progress | detail

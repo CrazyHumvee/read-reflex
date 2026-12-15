@@ -170,7 +170,8 @@ export function SessionScreen({ sessionId }: { sessionId: string }) {
       pauseTiming();
       const current = snapshot();
       if (!current) return;
-      const next = closeCurrentBlock(current, reason, nowIso());
+      const closingReason = current.blocks[current.currentBlockIndex].trialCount === 0 ? 'skipped' : reason;
+      const next = closeCurrentBlock(current, closingReason, nowIso());
       commit(next);
       await repo.saveSession(next);
       if (next.status === 'completed') {
@@ -342,6 +343,7 @@ export function SessionScreen({ sessionId }: { sessionId: string }) {
               setPaused(true);
             }}
             aria-label="Pause session"
+            style={{ whiteSpace: 'nowrap', flexShrink: 0 }}
           >
             ❚❚ Pause
           </button>

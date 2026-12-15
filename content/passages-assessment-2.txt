@@ -1,0 +1,137 @@
+=== band 2 | hockey | The Penalty Kill
+With four minutes left in the third period, the score was tied. Then Marcus got called for tripping. He skated to the penalty box with his head down, angry at himself. For the next two minutes, his team would have to play with one player fewer than the other side.
+
+On the bench, Coach Patel tapped three players on the shoulder. "Stay in a box," she told them. "Keep your sticks on the ice and block the passing lanes. Don't chase the puck into the corners."
+
+The other team set up quickly. They passed the puck around the outside, looking for an opening. One forward faked a shot and slid the puck across to his teammate. But Priya had her stick flat on the ice, and the pass hit her blade and bounced away.
+
+Each time the puck came loose, someone on Marcus's team fired it all the way down the ice. That forced the other team to skate back and start again, which used up precious seconds.
+
+The clock in the penalty box ticked down. With ten seconds left, Marcus stood up, holding the door. When the light turned green, he burst back onto the ice. Nobody had scored. Two minutes later, the game ended in a tie, and Marcus promised himself he would keep his stick down next time.
+? Why did Marcus go to the penalty box? | Tripping | Fighting another player | Taking too many shots | Arguing with the referee | cause
+? What did the coach tell the players to do? | Stay in a box and block passes | Chase the puck into the corners | Shoot whenever they could | Leave one player in front of the net | instruction
+? Why did the players fire the puck down the ice? | So they had to start over | To score a goal from far away | To warm up the goalie | Because the coach was angry | inference
+
+=== band 2 | football | The Fake Punt
+It was fourth down, and the Hawks were stuck on their own forty yard line. Everyone in the stands expected them to punt. The punter, a quiet kid named Theo, jogged onto the field and lined up deep behind the line.
+
+What the crowd did not know was that the coach had a plan. For weeks, the team had practiced a trick play. Theo would catch the snap, pretend to kick, and then throw the ball to Andre, who would sneak down the sideline.
+
+The ball was snapped. Theo caught it cleanly and lifted his leg as if to kick. The other team's players turned and ran back to block for their returner. At the last second, Theo stopped and looked down the field. Andre was wide open.
+
+Theo's throw wobbled through the air. For a moment, it looked like it would fall short. But Andre slowed down, reached out, and pulled it in. He ran another twenty yards before anyone could catch him.
+
+The crowd went wild. On the sideline, the coach was smiling, but he called Theo over before the next play. "Nice throw," he said. "Now forget about it. We only use that once a season." The Hawks scored a touchdown three plays later.
+? What did the other team expect the Hawks to do? | Punt | Run the ball | Kick a field goal | Throw a long pass | inference
+? How did the trick play fool the other team? | Theo pretended to kick | Andre fell down on purpose | The coach called a time out | Theo ran the ball himself | detail
+? What did the coach say about the trick play? | They only use it once a season | They should use it on every fourth down | Theo should have kicked instead | It was against the rules | detail
+
+=== band 2 | skiing | Whiteout
+The morning had started bright and clear, but by noon a thick cloud rolled over the mountain. Olivia and her brother Max were halfway down a long blue run when the snow started to fall sideways. Within minutes, they could barely see the trees on either side of the trail.
+
+Olivia had heard about whiteouts in her ski lessons. When the sky and the snow turn the same colour, it becomes almost impossible to tell where the ground is. Some skiers get so confused that they feel sick.
+
+"Stay close to the trees," she called to Max. "They're the only thing we can see." The dark shapes of the pines gave them something to follow. They skied slowly, making small turns, and stopped every few seconds to check that the other was still there.
+
+At one point, Max skied right off a small bump he could not see and landed on his back. He was fine, but his goggles had filled with snow. Olivia helped him clean them, and they kept going.
+
+It took them three times as long as usual to reach the bottom. When they finally saw the lights of the lodge, Max let out a whoop. Inside, they found a table by the window and watched the storm while their hands warmed up.
+? What is a whiteout? | When sky and snow look alike | When the run is closed for the rest of the day | When the trees are covered in snow | When the lift stops working | main-idea
+? Why did Olivia tell Max to stay near the trees? | They could see the trees | The snow was softer and slower near the trees | It was the fastest way down | The lodge was in the trees | cause
+? What happened when Max hit the bump? | He fell on his back | He broke a ski and had to walk | He lost his poles | He hurt his ankle | detail
+
+=== band 2 | e-bikes | The Battery Plan
+Noor wanted to ride her e-bike to her aunt's farm, which was on the far side of the valley. The problem was the battery. On a full charge, the bike could go about forty kilometres in the lowest assist mode. The farm was a little more than thirty kilometres away, and there was a big hill near the end.
+
+Noor's dad helped her make a plan. They looked at the route on a map and found a café about halfway. "If you use eco mode on the flat parts," he said, "you should have enough left for the hill. And if you get worried, you can charge at the café while you eat."
+
+Noor set out early on Saturday. The flat road along the river was easy, and she kept the bike in eco mode the whole time. When she reached the café, the battery showed more than half. She ate a muffin anyway and plugged in her charger for twenty minutes, just to be safe.
+
+The hill near the farm was steeper than it looked on the map. Noor switched to the highest mode and leaned forward. The motor hummed, and her legs pushed hard. At the top, the battery showed only two bars, but she had made it. Her aunt was waiting at the gate with lemonade.
+? Why was Noor worried about the trip? | The battery | She did not know the way to the farm | Her aunt was not home | The cafe might be closed | cause
+? What did Noor do at the café? | Ate and charged her battery | Called her dad to come and pick her up | Changed a flat tire | Switched to the highest mode | sequence
+? How much battery did Noor have at the top of the hill? | Two bars | A full charge | More than half | None at all | detail
+
+=== band 2 | sandbox | The Redstone Mistake
+Ethan had spent three evenings building a secret door for his base. When someone pressed a hidden button behind a painting, a wall of blocks would slide away to reveal a hidden room. He had wired it with glowing red dust and pistons, testing each part as he went.
+
+On the fourth evening, he invited his friend Lucas to see it. "Watch this," Ethan said, and pressed the button. Nothing happened. He pressed it again. Still nothing. Lucas raised an eyebrow, and Ethan felt his face turn warm.
+
+Ethan opened the wall from the other side and looked at the wiring. Everything seemed fine at first. Then he noticed something. Earlier that day, he had placed a torch on the floor near the door to light the hallway. The torch was sitting right next to one of the wires.
+
+He remembered reading that in this game, a torch placed next to a wire can change the signal. He broke the torch and pressed the button one more time. With a soft hiss, the wall slid open.
+
+Lucas laughed and clapped. "Okay, that is pretty cool," he admitted. Ethan grinned, but he also wrote himself a note on his desk at home: test everything again after you change anything nearby.
+? What was the secret door supposed to do? | Open with a hidden button | Open whenever someone walked up close to it | Lock the base at night | Light up the hallway | main-idea
+? What was stopping the door from working? | A torch next to a wire | A missing button | Lucas had broken it | The pistons were upside down | cause
+? What lesson did Ethan write down? | Retest after nearby changes | Never use pistons in a door | Always invite a friend to help you test | Torches should be placed on walls | inference
+
+=== band 2 | creatures | The Gym Battle
+For two weeks, Ava had been stuck on the fourth gym in her creature game. The gym leader used water creatures, and every time Ava challenged her, Ava's team was washed away within a few turns. Her strongest creature was a fire-type dragon, which was the worst possible choice against water.
+
+Instead of trying again and again, Ava decided to change her strategy. She read the type chart in the game. Water was strong against fire and rock, but it was weak against grass and electric attacks. Ava did not have a single grass or electric creature on her team.
+
+She spent an afternoon exploring a marsh to the east of the city, where the in-game guide said electric creatures lived. After a lot of searching, she caught a small yellow eel that could shoot sparks. She also found a fern creature hiding in the tall grass.
+
+Both new creatures were weak at first. Ava spent a few days training them on wild creatures until they were strong enough to keep up. Then she went back to the gym.
+
+This time, the battle was completely different. The eel's sparks knocked out the gym leader's first two creatures, and the fern finished off the rest. Ava had not even needed her dragon.
+? Why did Ava keep losing at the fourth gym? | Water beat her team | The gym leader was cheating every time | Her dragon was too small | She ran out of potions | cause
+? Where did Ava find electric creatures? | In a marsh east of the city | In the tall grass by the gym | In a cave under the mountain | In a shop in town | detail
+? What is the main idea of the story? | Change your strategy | Dragons are the best creatures in any battle | Gym leaders are too hard to beat | Training takes too long | main-idea
+
+=== band 2 | racing | Pit Stop
+Halfway through the online race, Daniel's car was in first place. He had made a good start and had driven clean laps without hitting any walls. But a small warning light had been blinking on his screen for the last two laps. His tires were wearing out.
+
+In this racing game, worn tires meant less grip. Every corner would get harder, and the car would start sliding. Daniel had a choice. He could keep going and hope the tires lasted, or he could pull into the pit lane for a fresh set. A pit stop would cost him about twenty seconds.
+
+The driver behind him, a player called Volt, was only eight seconds back. If Daniel stopped now, Volt would pass him. But Daniel looked at Volt's car and noticed that his tires were blinking too.
+
+Daniel made his decision and turned into the pits. His crew changed all four tires while he waited, tapping the wheel. He came out in second place, behind Volt.
+
+For the next three laps, Daniel's fresh tires gripped every corner while Volt slid wider and wider. On the final lap, Volt spun out in the hairpin turn. Daniel cruised past and took the win by more than ten seconds.
+? What did the blinking light mean? | His tires were wearing out | He was running out of fuel | He had hit a wall | Volt was close behind | detail
+? Why did Daniel stop even though Volt was close? | Volt's tires were worn too | He wanted to quit the race and start again | His crew told him to stop | He was in last place | inference
+? What happened to Volt on the last lap? | He spun out | He took a pit stop | He crashed into Daniel | He won the race | sequence
+
+=== band 2 | battle royale | Quiet Squad
+Grace and her squad had a reputation for being loud. They shouted callouts, laughed at their own mistakes, and sometimes ran straight into fights without a plan. They had fun, but they rarely made it past the halfway point of a match.
+
+One night, Grace suggested an experiment. For one whole match, they would only speak when they had something useful to say: an enemy's position, a low shield, or where they were moving next. No jokes, no yelling, no arguing.
+
+At first, it felt strange. They landed at a quiet ridge and looted in silence. When Jamal spotted a squad crossing a bridge, he said, "Three enemies, bridge, heading north," and nothing else. Grace was surprised by how easy it was to picture where the enemies were.
+
+They let the other squad pass and followed at a distance. When that squad started a fight with another team, Grace's squad waited until both sides were weak. Then they moved in together.
+
+They finished in second place, their best result ever. Afterward, all three of them started talking at once, laughing about how serious they had been. They agreed that the quiet squad was not as much fun, but they would use short callouts from now on.
+? What was Grace's experiment? | Only speaking when it was useful | Playing without any weapons | Landing in the busiest spot | Switching which player was the leader | main-idea
+? What did the squad do when they saw enemies on the bridge? | Followed them | Attacked them right away from the ridge | Ran the other way | Hid until the match ended | sequence
+? What did they decide to do afterward? | Use short callouts | Never talk during matches again | Play only with other squads | Stop playing the game | inference
+
+=== band 2 | outdoors | The Wrong Trail
+Liam and his older sister Kate set out on a hike to a lookout point in the provincial park. The map at the trailhead showed two trails. The red trail was short and steep, and the blue trail was longer but gentler. They chose the red one because they wanted to be back before dinner.
+
+About an hour in, Liam noticed that the trail markers had changed. Instead of red squares painted on the trees, there were yellow diamonds. Kate shrugged and kept walking. She thought the markers might just change colour partway up.
+
+But the trail kept going downhill instead of up. After another twenty minutes, they came out at the edge of a small lake that was not on their map at all. Kate pulled out her phone, but there was no signal.
+
+They talked it over. They knew the last red marker had been at a fork near a big fallen tree. The safest plan was to walk back to that fork instead of guessing. It took them forty minutes, and they were tired, but they found the fallen tree and the red trail going uphill.
+
+They did not make it to the lookout before sunset. But they got back to the car safely, and they learned to check the markers at every fork.
+? What showed them they were on the wrong trail? | New marker shapes | They saw a bear crossing the trail ahead | The trail ended at a road | Their map was missing | detail
+? Why did they walk back to the fork? | It was safer than guessing | Their phone told them to | They wanted to see the lake | Kate forgot her bag there | cause
+? What did they learn from the hike? | Check markers at forks | Never to go hiking with an older sister | To always take the longest trail | To hike only in the morning | inference
+
+=== band 2 | virtual reality | The Plank
+At the science centre, Hannah saw a sign for a virtual reality experience called The Plank. She watched other visitors put on a headset and step onto a real wooden board lying on the floor. Then they would freeze, wobble, and sometimes refuse to take another step. Some of them even screamed.
+
+When it was Hannah's turn, a staff member helped her put on the headset. Suddenly she was standing in an elevator. The doors opened, and she was at the top of a skyscraper. A narrow plank stretched out over the street far below, and the wind howled in her ears.
+
+Hannah knew she was really standing on a board on the floor of the science centre. She could even feel the carpet at the edges with her toes. But her legs did not believe her. Her heart pounded, and her hands felt sweaty inside the controllers.
+
+The staff member explained that the brain uses the eyes to judge danger, and in this case the eyes were winning. Hannah took a slow breath and stepped forward anyway. One step, then another, until she reached the end of the plank.
+
+When she took off the headset, her legs were shaking. She laughed and got right back in line to try again.
+? What was The Plank? | A virtual reality experience | A real board high above the street | A ride at an amusement park | A climbing wall | main-idea
+? Why did Hannah's body react with fear? | Her eyes fooled her brain | The board was really high above the floor | The staff member scared her | She had fallen before | cause
+? What did Hannah do after taking off the headset? | Got back in line | Went home | Sat down to rest | Told the staff to turn it off | sequence
