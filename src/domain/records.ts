@@ -190,6 +190,16 @@ export interface SkillState {
   recentUnfinished: boolean[];
   history: AdaptationEvent[];
   manualOverride: boolean;
+  passageEvidence?: PassageEvidenceRecord[];
+  assessmentBand?: Band;
+}
+
+export interface PassageEvidenceRecord {
+  passageId: string;
+  accuracyPct?: number;
+  comprehensionCorrect: number;
+  comprehensionTotal: number;
+  coachComfort?: 'comfortable' | 'okay' | 'struggled';
 }
 
 export type ReviewStatus = 'needs-review' | 'hesitant' | 'learned';
