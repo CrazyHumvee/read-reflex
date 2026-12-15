@@ -28,6 +28,11 @@ describe('oral scoring', () => {
     expect(scoreTimedRead(100, 0, Number.NaN).valid).toBe(false);
   });
 
+  it('rejects implausibly fast timed reads', () => {
+    expect(scoreTimedRead(122, 2, 3000).valid).toBe(false);
+    expect(scoreTimedRead(400, 0, 60000).valid).toBe(true);
+  });
+
   it('computes practice gain only when both reads exist', () => {
     expect(practiceGain(80, 95.5)).toBe(15.5);
     expect(practiceGain(undefined, 95)).toBeNull();

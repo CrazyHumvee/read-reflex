@@ -91,6 +91,7 @@ export function RepeatedReadingExercise({ api }: ExerciseProps) {
   };
 
   const attemptedWords = incomplete ? (lastWord === null ? 0 : lastWord + 1) : passage.wordCount;
+  const reviewScore = scoreTimedRead(Math.max(1, attemptedWords), Math.min(errors, Math.max(1, attemptedWords)), durationMs);
 
   const saveRead = async () => {
     if (busy) return;
@@ -227,8 +228,8 @@ export function RepeatedReadingExercise({ api }: ExerciseProps) {
           )}
           {latest?.wcpm !== undefined && (
             <p className="small muted" style={{ margin: 0 }}>
-              This read: {latest.wcpm} correct words per minute, {latest.accuracyPct}% accurate.
-              {gain !== null && ` Practice gain since read 1: ${gain > 0 ? '+' : ''}${gain}.`}
+              This read: {Math.round(latest.wcpm)} correct words per minute, {latest.accuracyPct}% accurate.
+              {gain !== null && ` Practice gain since read 1: ${gain > 0 ? '+' : ''}${Math.round(gain)}.`}
             </p>
           )}
           {gain !== null && <p className="small muted" style={{ margin: 0 }}>Practice gain is on a passage already read, so it is not a fresh-reading score.</p>}
@@ -300,11 +301,16 @@ export function RepeatedReadingExercise({ api }: ExerciseProps) {
               <input type="checkbox" checked={incomplete} onChange={(event) => setIncomplete(event.target.checked)} />
             </label>
             {incomplete && <p className="small muted">Tap the last word that was read in the passage above. Incomplete reads are saved but not scored.</p>}
+            {!incomplete && !reviewScore.valid && (
+              <p className="small" role="status">
+                {reviewScore.reason}
+              </p>
+            )}
             <div className="grid-2">
               <button className="btn" onClick={startRead}>
                 Redo timing
               </button>
-              <button className="btn primary" onClick={() => void saveRead()} disabled={busy || (incomplete && lastWord === null)}>
+              <button className="btn primary" onClick={() => void saveRead()} disabled={busy || (incomplete ? lastWord === null : !reviewScore.valid)}>
                 Save read
               </button>
             </div>

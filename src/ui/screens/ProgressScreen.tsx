@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { AdaptationEvent, Observation, OralReadingSample, ReviewItem, SessionRecord, SkillKind, TrialRecord } from '../../domain/records';
+import { EXERCISE_SHORT_NAMES } from '../../domain/session/routines';
 import { formatLocalDate, formatMinutes, isLongGap } from '../../domain/timing/dates';
 import { useApp } from '../app-context';
 import { buildMetricRows } from '../metric-rows';
@@ -12,6 +13,11 @@ type Tab = 'learner' | 'coach';
 
 const SKILL_NAMES: Record<SkillKind, string> = { recognition: 'Words', passage: 'Passages', sentence: 'Sentences', functional: 'Scenes' };
 const RECENT_DAYS = 28;
+
+function routineLabel(session: SessionRecord): string {
+  if (session.routineId === 'drill' && session.drillExercise) return `${EXERCISE_SHORT_NAMES[session.drillExercise]} drill`;
+  return { default: 'Standard', awareness: 'Text-awareness', quick: 'Quick', baseline: 'Starting check', drill: 'Drill' }[session.routineId];
+}
 
 function describeEvent(event: AdaptationEvent): string {
   const verb =
@@ -28,8 +34,10 @@ function describeEvent(event: AdaptationEvent): string {
               : event.change === 'baseline'
                 ? 'Starting level'
                 : 'Kept the same';
-  const variable = event.variable === 'msPerWord' ? 'exposure (ms/word)' : event.variable === 'selfPaced' ? 'untimed' : event.variable;
-  return `${verb}: ${variable} ${String(event.from)} → ${String(event.to)}`;
+  const variable = event.variable === 'msPerWord' ? 'exposure (ms/word)' : event.variable === 'selfPaced' ? 'timing' : event.variable;
+  const show = (value: AdaptationEvent['to']) => (event.variable === 'selfPaced' ? (value === true ? 'untimed' : 'timed') : String(value));
+  if (event.change === 'baseline') return `${verb}: ${variable} ${show(event.to)}`;
+  return `${verb}: ${variable} ${show(event.from)} → ${show(event.to)}`;
 }
 
 export function ProgressScreen() {
@@ -177,7 +185,7 @@ export function ProgressScreen() {
               .map((session) => (
                 <div key={session.id} className="row spread small">
                   <span>
-                    {formatLocalDate(session.startedAt)} · {session.routineId}
+                    {formatLocalDate(session.startedAt)} · {routineLabel(session)}
                     {session.status === 'ended_early' && ' · ended early'}
                     {session.warmup && ' · warm-up'}
                   </span>

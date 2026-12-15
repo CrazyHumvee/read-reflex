@@ -842,3 +842,20 @@ figure.chart svg {
 .chart .dot {
   fill: var(--accent);
 }
+
+.btn.big {
+  flex-direction: column;
+  gap: 2px;
+}
+
+.btn small {
+  display: block;
+  font-size: 0.72em;
+  font-weight: 500;
+  opacity: 0.75;
+}
+
+.toggle-row input,
+.toggle-row select {
+  flex-shrink: 0;
+}
