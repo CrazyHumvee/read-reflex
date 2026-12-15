@@ -94,6 +94,7 @@ export interface FunctionalScene {
 export interface SequenceStep {
   controlId: string;
   minHoldMs?: number;
+  group?: number;
 }
 
 export interface FunctionalTask extends ContentBase {

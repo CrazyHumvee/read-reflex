@@ -50,3 +50,28 @@ describe('functional evaluation', () => {
     expect(evaluateAction(subject, first.progress, { controlId: 'red' }).complete).toBe(true);
   });
 });
+
+describe('grouped sequences', () => {
+  it('allows any order inside a group but enforces group order', () => {
+    const subject = task({
+      controls: [
+        { id: 'radio', label: 'Radio', action: 'tap' },
+        { id: 'door', label: 'Door', action: 'tap' },
+        { id: 'ask', label: 'Ask', action: 'tap' },
+        { id: 'threaten', label: 'Threaten', action: 'tap' }
+      ],
+      requiredSequence: [
+        { controlId: 'radio', group: 0 },
+        { controlId: 'door', group: 0 },
+        { controlId: 'ask', group: 1 }
+      ],
+      orderMatters: true,
+      neutralControlIds: []
+    });
+    expect(evaluateAction(subject, EMPTY_PROGRESS, { controlId: 'ask' }).verdict).toBe('incorrect');
+    const first = evaluateAction(subject, EMPTY_PROGRESS, { controlId: 'door' });
+    expect(first.verdict).toBe('progress');
+    const second = evaluateAction(subject, first.progress, { controlId: 'radio' });
+    expect(evaluateAction(subject, second.progress, { controlId: 'ask' }).complete).toBe(true);
+  });
+});

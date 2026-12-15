@@ -1,0 +1,452 @@
+# Word and phrase recognition items.
+# "## band N" starts a band. "@topic name" sets the topic for following lines. One item per line.
+
+## band 1
+@topic general
+open
+close
+press
+hold
+jump
+climb
+build
+craft
+start
+pause
+team
+score
+level
+coins
+power
+speed
+shield
+armor
+ammo
+reload
+search
+trade
+equip
+heal
+skip
+quit
+ready
+round
+match
+@topic sports
+goal
+pass
+shoot
+skate
+puck
+helmet
+coach
+whistle
+tackle
+kick
+snow
+slope
+trail
+brake
+gear
+@topic everyday
+battery
+charge
+update
+signal
+volume
+@topic general
+press start
+hold jump
+tap to open
+open the door
+pick up
+drop item
+new game
+game over
+try again
+low health
+full health
+next level
+skip intro
+team chat
+join team
+find the key
+use the map
+go back
+turn left
+turn right
+look up
+stay here
+wait here
+not now
+press E
+hold F
+swap gear
+buy now
+sold out
+level up
+@topic sports
+pass the puck
+shoot now
+cross the line
+take a knee
+ski down
+check the map
+lift closed
+trail open
+helmet on
+brake hard
+@topic everyday
+low battery
+plug in
+turn off
+sign in
+log out
+saved
+not saved
+try later
+hold on
+tap here
+
+@topic general
+map
+lock
+key
+door
+fire
+water
+rock
+wood
+gold
+loot
+safe
+zone
+## band 2
+@topic general
+inventory
+objective
+mission
+complete
+location
+unlock
+upgrade
+explore
+defend
+reward
+health bar
+respawn
+teammate
+continue
+settings
+controller
+vehicle
+weapon
+supplies
+fortress
+@topic sports
+defence
+offside
+penalty
+overtime
+tournament
+goalie
+quarterback
+touchdown
+snowboard
+mountain
+@topic outdoors
+battery level
+motor
+pedal
+trailhead
+weather
+@topic everyday
+password
+download
+message
+schedule
+notice
+receipt
+storage
+connected
+disabled
+private
+@topic general
+hold to interact
+press to continue
+return to base
+collect the coins
+find the exit
+open the chest
+equip a weapon
+locked for now
+needs a key
+reach the top
+avoid the water
+follow the arrow
+defend the base
+not enough coins
+inventory full
+mission complete
+quest updated
+new item found
+heal your team
+revive your teammate
+@topic sports
+power play
+line change
+penalty box
+next drill
+two-minute warning
+first down
+pass to the left
+chairlift closed
+blue run only
+expert terrain
+@topic outdoors
+switch to eco mode
+battery saver on
+storm warning
+trail closed ahead
+stay on the path
+@topic everyday
+update required
+download paused
+no connection
+try again later
+check your email
+tap to confirm
+swipe to unlock
+enter your code
+battery at ten percent
+restart to finish
+@topic general
+backpack
+direction
+emergency
+platform
+diamond
+treasure
+pressure
+capture
+survive
+@topic general
+check your inventory
+the door is locked
+press and hold
+open the menu
+choose a reward
+
+@topic general
+shortcut
+upstairs
+underground
+cargo
+helicopter
+parachute
+## band 3
+@topic general
+immediately
+equipment
+unavailable
+requirement
+accessible
+temporary
+permanent
+activate
+deactivate
+contains
+prevent
+restricted
+authorized
+generator
+ammunition
+eliminated
+abandoned
+challenge
+condition
+instruction
+@topic sports
+substitution
+interference
+possession
+regulation
+championship
+conditioning
+@topic outdoors
+avalanche
+visibility
+elevation
+assistance
+temperature
+conditions
+@topic everyday
+confirmation
+notification
+subscription
+verification
+application
+automatically
+@topic general
+access denied
+additional resources required
+return to the previous location
+cannot repair without parts
+requires two players
+activate both switches
+not available in this mode
+complete the previous mission
+only one item allowed
+defeat the guard first
+the bridge is unstable
+storage capacity reached
+the gate opens at night
+cannot carry while climbing
+wait for the signal
+deliver it before sunset
+@topic sports
+offside on the play
+interference penalty called
+regulation time expired
+substitution not allowed
+receiver out of bounds
+@topic outdoors
+visibility is limited today
+lift on wind hold
+turbo unavailable below twenty percent
+avalanche risk is high
+@topic everyday
+verification code sent
+notifications are turned off
+subscription will renew
+your request is pending
+automatic updates paused
+connect to a charger
+@topic general
+destination
+investigate
+recommended
+electricity
+maximum
+minimum
+eventually
+reinforced
+surrounded
+transferred
+encrypted
+legendary
+experience
+collapsed
+remaining
+@topic general
+only silver keys accepted
+reach the checkpoint first
+supplies drop at midnight
+two players needed to lift
+the vault is under alarm
+press both buttons together
+stand on the pressure plate
+the guard patrols the hallway
+listen for the second signal
+
+## band 4
+@topic general
+simultaneously
+unfortunately
+approximately
+consequences
+unauthorized
+compatibility
+deteriorating
+interruption
+reinforcements
+transmission
+unrecoverable
+insufficient
+prerequisite
+coordinates
+malfunction
+irreversible
+@topic sports
+disqualification
+unsportsmanlike
+interception
+acceleration
+determination
+@topic outdoors
+precipitation
+hypothermia
+responsibilities
+intermediate
+navigation
+@topic everyday
+configuration
+troubleshooting
+authentication
+maintenance
+synchronizing
+requirements
+temporarily
+permissions
+@topic general
+insufficient materials to craft this item
+both players must hold the switch simultaneously
+progress will not be saved until the checkpoint
+this action cannot be undone
+the extraction point has moved north
+reinforcements arrive after the alarm
+unauthorized personnel will be removed
+transmission interrupted by the storm
+deliver the package without taking damage
+complete the trial before the timer expires
+you cannot fast travel while in combat
+trading is disabled during ranked matches
+@topic sports
+unsportsmanlike conduct results in a penalty
+the play was reviewed and overturned
+players must remain behind the line
+interception returned for a touchdown
+@topic outdoors
+intermediate terrain recommended for this run
+hypothermia risk increases after dark
+navigation unavailable in this area
+reduce speed on steep descents
+@topic everyday
+authentication failed please try again
+maintenance scheduled for tonight
+the device is temporarily unavailable
+storage is almost full delete some files
+permissions required to continue
+synchronizing your progress
+@topic general
+considerably
+extraordinary
+environmental
+accomplishment
+characteristics
+investigation
+communication
+responsibility
+transportation
+underestimated
+disconnected
+occasionally
+participation
+@topic general
+the bridge collapses if more than two players cross
+power must be restored before the elevator works
+only players without weapons may enter the lobby
+the shop restocks once every twenty-four hours
+your squad must stay within the blue circle
+abandoning a ranked match counts as a loss
+items left on the ground disappear after five minutes
+hold the shield button to block incoming attacks
+@topic sports
+the faceoff is in the neutral zone
+substitutes must enter from the bench
+the slope is groomed every morning
+ride single file on narrow trails
+@topic everyday
+your download will resume on wi-fi
+turn on location to use this feature
+the update finishes after a restart

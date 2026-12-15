@@ -1,0 +1,117 @@
+=== band 3 | everyday | The Group Chat
+The team group chat was usually a mess of jokes, memes, and pictures of people's lunches. Messages piled up by the hundreds every day, and most players had learned to scroll quickly to the bottom without reading anything.
+
+On Thursday night, the coach posted a short message in the middle of a long meme battle: "Tomorrow's game moved to the north rink. Bus leaves at six fifteen, not seven." Within seconds, it was buried under a flood of reaction pictures.
+
+The next evening, only half the team showed up for the bus at six fifteen. The rest arrived at seven to an empty parking lot, and several parents had to drive them across the city. The team started the game with just two lines and lost badly in the first period. Afterward, the captain asked everyone to turn on notifications for the coach's messages and suggested a separate channel just for schedule changes. The memes continued, but important information never got lost again.
+? Why did half the team miss the bus? | The coach's message got buried in the chat | The bus left early by mistake | The coach forgot to tell them | It was snowing | cause
+? What solution did the captain suggest? | A separate channel for schedule changes | Banning all memes | Leaving the chat | Calling every player | detail
+? What is the main idea of the passage? | Important messages can be missed in busy feeds | Group chats are useless | The team was not very good | Parents should drive more | main-idea
+
+=== band 4 | shooter | The Objective Feed
+In competitive team shooters, the most important information is rarely the loudest. Explosions, gunfire, and flashing effects grab a player's attention, but the details that decide a match often appear quietly in the objective feed. This narrow strip of text, usually in a corner of the screen, reports events such as captured points, destroyed generators, and changes to the mission.
+
+Professional players train themselves to glance at the feed every few seconds, the same way experienced drivers check their mirrors. During one tournament match, a team was defending a control point when a single line appeared: "Bravo generator under attack." Most of the team stayed focused on the battle in front of them. Only their support player noticed the message and rotated to the generator, arriving just in time to stop the attackers.
+
+Commentators later called it the turning point of the series. When asked how she had known, the player shrugged and explained that she had simply read the feed, which had been telling everyone what was happening. Her coach uses the clip to teach new players that awareness is not about having faster reflexes. It is about noticing the information that is already on the screen.
+? What is the objective feed? | A strip of text reporting mission events | A live video stream of the match | The team's voice chat | A list of player scores | detail
+? Why did the support player reach the generator in time? | She read a message in the feed | Her teammates shouted at her | She heard explosions nearby | She guessed correctly | cause
+? According to the coach, what is awareness mostly about? | Noticing information already on the screen | Having faster reflexes than others | Owning better equipment | Playing many more hours | main-idea
+
+=== band 4 | hockey | The Video Session
+After a disappointing loss in the semifinal, the coaches of the Riverside Hawks scheduled a two-hour video session instead of a practice. Several players were frustrated, because they believed they needed more time on the ice, not in a dark room watching themselves make mistakes.
+
+The video revealed a pattern none of them had noticed during the game. Every time the opponent's defence collected the puck behind its own net, one forward swung wide toward the boards. A quick pass to that forward almost always produced a dangerous rush. The Hawks' wingers, focused on chasing the puck, had repeatedly left that lane wide open.
+
+The coach paused the video on a frame where the warning signs were obvious: the forward had raised his stick and was calling for the pass. "The play announces itself," she said. "You just have to be looking." Over the following week, the team practised shoulder checks before every forecheck, training their eyes to scan the ice rather than lock onto the puck. In the rematch, the Hawks intercepted that same pass four times. Players who had complained about the video session admitted that the most valuable lesson had come from watching rather than skating.
+? What pattern did the video reveal? | A forward swinging wide received dangerous passes | Their goalie was weak on the glove side | The Hawks took too many penalties | Their defence skated too slowly | detail
+? What did the coach mean by "The play announces itself"? | There are visible clues before the play happens | Players shout their plays out loud | The announcer describes each play | Plays happen completely at random | inference
+? Why did the players' opinion of the video session change? | It led to success in the rematch | They enjoyed sitting in the dark | The coach cancelled every practice | They were allowed to watch a movie | inference
+
+=== band 4 | skiing | The Ski Patrol Board
+Every morning at the base of Whitecap Mountain, the ski patrol updates a large board beside the main lift. To many visitors, it looks like a confusing collection of symbols, colours, and abbreviations. To experienced skiers, it is the most useful object on the mountain.
+
+The board lists which runs have been groomed overnight, which lifts are operating, and the current avalanche danger rating for each zone. A run marked with a snowflake has been smoothed by grooming machines, while a crossed-out symbol means the run is closed. The avalanche rating uses five levels, from low to extreme, and each level comes with specific advice about where it is reasonable to ski.
+
+Patrollers say the board is often ignored by exactly the people who need it most. Visitors who rush to the lifts sometimes end up on icy, ungroomed runs beyond their ability or wander toward closed terrain. In contrast, skiers who spend thirty seconds reading the board tend to have better days, finding smooth snow in the morning and safer slopes in the afternoon. As one patroller put it, the board answers most of the questions people later ask at the first aid hut.
+? What does a snowflake symbol on the board mean? | The run was groomed overnight | The run is closed today | It is currently snowing | Avalanche danger is extreme | detail
+? Who, according to patrollers, most often ignores the board? | The people who need it most | Expert skiers | Ski instructors | Members of the patrol | detail
+? What does the patroller's final comment suggest? | Reading the board could prevent many problems | The first aid hut is understaffed | The board should be removed | Skiers ask too many questions | inference
+
+=== band 4 | e-bikes | Classes of E-Bikes
+Not all electric bikes are treated the same way by the rules of the road. In many places, e-bikes are divided into classes based on how the motor helps the rider and how fast the bike can go with assistance. Knowing the differences matters, because certain paths and parks only allow particular classes.
+
+A class one e-bike provides assistance only while the rider is pedalling, and the motor stops helping at a moderate speed. A class two e-bike also has a throttle, allowing the rider to move without pedalling at all. A class three e-bike assists while pedalling at a higher maximum speed and is often restricted from multi-use trails shared with walkers.
+
+Riders sometimes assume that because their bike has pedals, it is welcome anywhere a regular bicycle can go. This is not always true. Trail signs increasingly list the classes that are permitted, and riders who ignore them can be fined or asked to leave. Before heading to a new trail, experienced riders check both the posted signs and the park's website, especially when bringing a more powerful bike.
+? What makes a class two e-bike different from class one? | It has a throttle that works without pedalling | It has no motor at all | It has a lower top speed | It is designed only for children | detail
+? Why should riders check signs before using a trail? | Some trails allow only certain classes | Trails change direction every day | Signs show the best viewpoints | Signs list the rental prices | main-idea
+
+=== band 4 | sandbox | Automating the Farm
+Experienced builders in sandbox games often reach a point where gathering resources by hand becomes tedious. At that stage, many begin designing automated farms, machines that harvest crops, collect materials, and sort items with little or no effort from the player.
+
+Building an automatic farm requires careful reading and planning. Tutorials typically include diagrams with precise block placements, along with notes explaining why each part matters. A common mistake is copying the diagram while skipping the notes. For example, a guide might mention that water must flow in a specific direction or that a collection hopper must face the storage chest. Missing a single detail can cause the entire system to fail silently, leaving the builder confused about what went wrong.
+
+Many builders now keep a notebook, or a document on their phone, listing the steps they have completed. When a machine does not work, they compare their build with the guide line by line rather than tearing everything down. This patient approach not only fixes problems faster but also teaches them how the machines actually work, allowing them to design improvements of their own instead of relying entirely on someone else's design.
+? What common mistake does the passage describe? | Copying the diagram but skipping the notes | Using far too much water | Building too many chests | Following the guide too slowly | detail
+? How do builders find problems more efficiently? | Comparing their build with the guide line by line | Tearing the whole machine down | Starting over in a new world | Asking someone else to build it | detail
+? What extra benefit does the patient approach provide? | Understanding how the machines work | Finding rare items faster | Earning more in-game money | Making new friends online | inference
+
+=== band 4 | survival | The Ration Plan
+The survival challenge lasted seven in-game days, and the rules were posted on the loading screen. Players would receive only one supply crate at the start. No new food would appear on the map until day five. Anyone whose hunger meter emptied completely would be eliminated.
+
+Lucia read the rules twice while the map loaded. Instead of eating whenever her character felt hungry, she divided her supplies into daily portions. She also noticed a line most players had skipped: fishing was allowed, but only at night when the river guards left their posts.
+
+By day three, the chat was full of panicked messages. Many players had eaten their entire crate in the first two days, assuming more food would appear. Several were eliminated before day five. Lucia, meanwhile, had built a small fishing hut and caught enough each night to stretch her rations. When the final supply drop arrived, she was one of only six players remaining. The winning strategy, she later wrote in the game's forum, had been printed on the screen before the match even began.
+? Why were many players eliminated early? | They ate all their food too quickly | Guards attacked them at night | The river flooded the map | They never built a hut | cause
+? What rule did most players skip? | Fishing was allowed at night | Food would appear on day two | Crates could be traded | Huts were not allowed | detail
+? What does Lucia's forum post suggest? | Reading the rules carefully gave her the advantage | She won mainly through luck | The challenge was unfair | Fishing was the most fun part | main-idea
+
+=== band 4 | science | Inattentional Blindness
+Psychologists have shown that people can miss surprisingly obvious things when their attention is focused elsewhere. In one famous type of experiment, viewers are asked to count how many times players in white shirts pass a basketball. Partway through the video, a person in a gorilla costume walks through the scene, pauses, and walks off. A large number of viewers never notice the gorilla at all.
+
+This effect, known as inattentional blindness, does not mean people have poor eyesight. Their eyes may point directly at the unexpected object, but their brain filters it out because it does not seem relevant to the current goal. Attention works like a spotlight, brightening some information while leaving the rest in shadow.
+
+The same thing can happen with written information. A gamer focused on fighting enemies may miss an instruction displayed in the middle of the screen. The good news is that attention can be trained. Developing the habit of briefly scanning a scene for text, labels, and signs makes it more likely that important information will enter the spotlight. Researchers suggest that simply knowing about inattentional blindness can make people more alert to what they might be missing.
+? What is inattentional blindness? | Missing obvious things because attention is elsewhere | Having poor eyesight | Being unable to read quickly | Seeing things that are not there | main-idea
+? How does the passage describe attention? | Like a spotlight | Like a camera | Like a mirror | Like a radio | detail
+? What habit does the passage suggest? | Briefly scanning scenes for text and signs | Playing fewer video games | Staring at a single spot | Closing your eyes to focus | detail
+
+=== band 4 | football | The Two-Minute Drill
+In the final two minutes of a close football game, every second becomes valuable. Teams that are behind use a strategy called the two-minute drill, a fast-paced series of plays designed to move the ball quickly while preserving as much time as possible.
+
+During this stretch, players must understand which situations stop the clock and which allow it to keep running. An incomplete pass stops the clock, as does a player running out of bounds. A completed pass that stays inbounds, however, lets the clock continue, forcing the offence to hurry to the line or use a precious timeout.
+
+Coaches prepare for these moments by giving players wristband cards listing quick plays, often with short notes about clock management. A receiver who reads that a particular play is designed to end at the sideline knows he must step out of bounds after the catch, even if he could gain a few extra yards by staying in. Teams that rehearse these details remain calm under pressure, while unprepared teams often waste time arguing about what to do next. In many games, the outcome depends less on athletic talent than on who has absorbed the information on those small cards.
+? Which action allows the clock to keep running? | A completed pass that stays inbounds | An incomplete pass | A player running out of bounds | A team calling a timeout | detail
+? Why might a receiver step out of bounds instead of gaining more yards? | To stop the clock | To avoid a penalty | To catch his breath | To confuse the referee | inference
+
+=== band 4 | everyday | The Terms and Conditions
+Before downloading a new app, Gabriel faced the familiar screen: a long scroll of terms and conditions with a button at the bottom labelled "I agree." Like most people, he usually tapped it immediately. This time, out of curiosity, he decided to skim the document first.
+
+Most of it was dense legal language, but a few sections were surprisingly clear. One paragraph explained that the app collected location data even while it was closed. Another said that uploaded photos could be used in the company's advertising. A third mentioned that the free trial would automatically convert to a monthly subscription unless cancelled within seven days.
+
+Gabriel decided not to install that app and found an alternative with clearer privacy settings. He later mentioned the experience to his older sister, who admitted she had been paying for a subscription she had forgotten about for nearly a year. Neither of them now reads every word of every agreement, but they look for key sections, especially anything about payments, personal data, and cancellation. As Gabriel put it, the important parts are often written in plain language; they are just hidden in places people are trained not to look.
+? What did Gabriel discover in the terms? | The app tracked location, used photos and auto-renewed | The app would stay free forever | The app contained no advertising | The app was meant only for adults | main-idea
+? What happened to Gabriel's sister? | She paid for a forgotten subscription for almost a year | She lost all of her photos | Her phone was hacked | She deleted every app she had | detail
+? Which sections do they now look for? | Payments, personal data and cancellation | Only the very first paragraph | The company's mailing address | The size of the print | detail
+
+=== band 4 | vr | Comfort Settings
+Many people feel dizzy or nauseated when they first try virtual reality, especially in games where they move through the world using a joystick while their body stays still. This mismatch between what the eyes see and what the inner ear feels is known as simulation sickness.
+
+Developers have created a range of comfort settings to reduce it, but these options are frequently buried in menus that players never open. One common setting is snap turning, which rotates the view in sudden steps instead of smoothly. Another is a vignette, which darkens the edges of the vision during movement to reduce the sense of motion. Some games also offer teleport movement, letting players point to a location and appear there instantly.
+
+When Zara's cousin first tried her headset, he lasted only five minutes before feeling ill. Zara remembered reading about comfort settings in a review and switched on snap turning and the vignette. Her cousin tried again and played for half an hour without any trouble. Over several sessions, he gradually turned the settings off as his body adapted. The difference between a miserable first experience and an enjoyable one had been a few lines of text in a settings menu.
+? What causes simulation sickness? | A mismatch between what the eyes see and the body feels | Wearing the headset too tightly | Very bright colours | Loud sound effects | cause
+? What does a vignette do? | Darkens the edges of vision during movement | Shows a map of the room | Teleports the player instantly | Turns the view in steps | detail
+? Why was the cousin able to turn the settings off later? | His body adapted over several sessions | The game released an update | Zara removed them without asking | He bought a newer headset | inference
+
+=== band 4 | outdoors | Reading the Avalanche Forecast
+Backcountry skiers and snowshoers rely on a daily avalanche forecast written by professionals who study the snowpack. The forecast is not simply a danger rating; it includes a detailed description of the specific problems present, where they are most likely to be found, and how they could be triggered.
+
+A typical forecast might describe a wind slab, a stiff layer of snow deposited by strong winds on the sheltered side of ridges. It might specify that the problem is most likely on north and east facing slopes above the tree line and that a single skier could trigger it. Another day might describe a persistent weak layer buried deep in the snowpack, which is harder to predict and can produce large avalanches long after a storm has ended.
+
+Guides emphasize that the most dangerous habit is checking only the coloured rating at the top of the page. A moderate rating may sound reassuring, yet the written details might warn that certain slopes remain very dangerous. Experienced travellers read the entire forecast, compare it with what they observe in the field, and adjust their route accordingly. In avalanche terrain, careful reading is not an academic skill; it is a survival skill.
+? What is a wind slab? | A stiff layer of snow deposited by wind | A strong gust on the summit | A flat area safe for camping | A type of ski | detail
+? Why is checking only the coloured rating dangerous? | The written details may warn about specific slopes | The colours are often wrong | The rating is updated weekly | It is too hard to see | main-idea
+? What does the final sentence suggest? | Careful reading can keep people alive | Forecasts are only for scientists | Reading is boring outdoors | Guides dislike forecasts | inference

@@ -1,0 +1,115 @@
+=== band 2 | outdoors | The Campfire Rules
+On the first night of the camping trip, Aiden wanted to build a huge campfire. He had seen them in movies, with flames taller than a person. He started piling up branches in the fire pit.
+
+His uncle pointed at a metal sign beside the pit. It listed the park's fire rules. Fires must stay inside the metal ring. Flames should be no higher than your knees. Never leave a fire alone, and drown it with water before bed. At the bottom, in red letters, it said that fire bans can start without warning in dry weather.
+
+Aiden built a smaller fire, and they roasted marshmallows. Before bed, they poured two buckets of water over the coals and stirred them until they were cold. The next morning, a ranger drove by and announced a fire ban because of the dry wind. Aiden understood why the rules mattered.
+? What did the sign say about the height of flames? | No higher than your knees | As high as you want | Taller than a person | Below your ankles | detail
+? How did they put the fire out? | Poured water and stirred until cold | Let it burn out | Covered it with leaves | Blew on it | detail
+? Why was the fire ban announced? | The wind was dry | Aiden's fire was too big | It was raining | The park was closing | cause
+
+=== band 3 | shooter | The Patch Notes
+Every few weeks, the developers of Rift Squad release an update along with a long list called patch notes. Most players scroll past them and jump straight into a match. Isabel used to do the same thing until her favourite strategy suddenly stopped working.
+
+She had always relied on the long-range rifle. She would find a high spot, wait patiently, and pick off opponents from a distance. After one update, her shots seemed to do almost no damage. She assumed the game was glitching and complained in the chat.
+
+A teammate suggested she read the patch notes. Buried in the middle of the list was a single line: "Long-range rifle damage reduced beyond one hundred metres." The developers had made the change because the rifle was too powerful. Isabel adjusted by moving closer to fights and switching to a mid-range weapon. Within a week, she was winning again. Now she reads the patch notes before every new season, because a single sentence can change the whole game.
+? Why did Isabel's rifle stop working well? | An update reduced its long-range damage | The game was glitching | Her account was hacked | She forgot to upgrade it | cause
+? What did Isabel do after reading the patch notes? | Moved closer and used a mid-range weapon | Quit the game for a month | Kept sniping from far away | Asked the developers for a refund | detail
+? What is the main idea of the passage? | Short written notes can change how you should play | Rifles are always the best weapon | Developers ignore what players want | Patch notes are too long to read | main-idea
+
+=== band 3 | hockey | The Rule Change
+When Marcus moved up to the older age group, nobody warned him about body checking. In his old league, players could not hit each other on purpose. In the new league, clean body checks were allowed.
+
+During his first game, Marcus carried the puck along the boards with his head down, the same way he always had. A defender stepped into him and knocked him flat. He was not hurt, but he was shocked. He looked at the referee, expecting a penalty. The referee simply waved for play to continue.
+
+After the game, the coach gave every new player a printed summary of the league rules. Marcus read it twice. One section explained how to protect yourself: keep your head up, angle your body, and never stop with your back to the boards. Over the next few weeks, Marcus practised skating with his head up. Not only did he get hit less often, but he also started seeing open teammates he had never noticed before.
+? Why didn't the referee call a penalty? | Clean body checks were allowed in the new league | The referee missed it | Marcus fell on his own | The period had ended | cause
+? What unexpected benefit did keeping his head up give Marcus? | He noticed open teammates | He skated faster | He took more shots | He was named captain | inference
+? What did the printed summary help Marcus learn? | How to protect himself under the new rules | How to sharpen his skates | Where to sit on the bench | How to win faceoffs | main-idea
+
+=== band 3 | skiing | Out of Bounds
+The rope line at the edge of the ski run had a bright orange sign attached to it. It read, "Area closed. Uncontrolled avalanche terrain. Do not enter." Beyond the rope, the snow looked perfect: deep, untracked, and sparkling in the sun.
+
+Chloe and her brother stopped at the rope. A group of older skiers ducked under it and disappeared into the trees, whooping with excitement. Her brother wanted to follow them. Chloe pointed at the sign and refused.
+
+They continued down the marked run instead. About twenty minutes later, they heard a deep rumble from across the valley, followed by the sound of a helicopter. At the bottom, the ski patrol had blocked off the area. A slab of snow had broken loose right where the older skiers had gone. Fortunately, everyone was found safe, but two of them needed help getting down. Chloe's brother did not say much on the drive home, but he looked at warning signs differently after that day.
+? What did the orange sign warn about? | Avalanche danger in a closed area | A broken chairlift | Ice on the trail | A ski race | detail
+? Why did Chloe refuse to go past the rope? | She read and respected the warning | She was too tired | She disliked deep snow | Her parents were watching | inference
+? How did her brother's attitude change? | He took warning signs more seriously | He stopped skiing | He stayed angry at Chloe | He wanted to join the patrol | inference
+
+=== band 3 | e-bikes | The Error Code
+Halfway up a forest trail, Jayden's e-bike suddenly lost its power. The motor went silent, and the screen flashed a message: "Error twenty-one. Speed sensor not detected." Pedalling the heavy bike uphill without help felt like riding through wet cement.
+
+Jayden's first instinct was to call his parents for a ride. Instead, he took a breath and searched the error code on his phone. The manufacturer's website explained that the speed sensor uses a small magnet attached to the rear wheel. If the magnet gets knocked out of position, the sensor cannot detect the wheel turning, so the motor shuts off for safety.
+
+He crouched beside the back wheel and found the problem immediately. A branch had bumped the magnet sideways, so it no longer lined up with the sensor. Jayden slid it back into place, switched the bike off and on again, and the screen returned to normal. What could have been a long walk home took less than five minutes to fix, all because he read the message instead of panicking.
+? Why did the motor shut off? | The speed sensor could not detect the wheel | The battery was empty | The hill was too steep | The brakes were stuck | cause
+? How did Jayden fix the problem? | He lined the magnet up with the sensor again | He replaced the battery | He called his parents | He pedalled harder | detail
+? What is the lesson of the passage? | Reading an error message can lead to a quick fix | E-bikes break very easily | Never ride in a forest | Always carry spare parts | main-idea
+
+=== band 3 | sandbox | The Server Rules
+When Aria joined a new building server, a large wooden board stood at the spawn point. It listed twelve rules. Most new players ran past it, eager to start building. Aria stopped and read every line.
+
+Rule seven said that all builds must be at least two hundred blocks from spawn. Rule nine said that players must place a sign with their name on any land they claim. Rule twelve warned that unclaimed builds would be removed during weekly cleanups.
+
+Over the next week, Aria watched the chat fill with angry messages. Players complained that their houses had vanished overnight. Some had built right next to spawn. Others had never placed a name sign. The moderators kept replying with the same message: "Please read the rules at spawn." Aria's castle, built far from spawn and marked with her name, stayed exactly where she left it. A few months later, the moderators invited her to help welcome new players, mostly by pointing them toward the board.
+? Why did other players' houses disappear? | They broke rules about location or name signs | Someone destroyed them | The server crashed | They forgot to save | cause
+? What did rule nine require? | A name sign on claimed land | Building far from spawn | Joining weekly cleanups | Helping new players | detail
+? Why might the moderators have chosen Aria as a helper? | She understood and followed the rules | She built the biggest castle | She complained the most | She had the most friends | inference
+
+=== band 3 | creatures | The Weather Effect
+In the region known as the Misty Coast, the weather changes every hour. Mateo had noticed a small cloud icon in the corner of his screen, but he never paid much attention to it. He was more interested in catching rare creatures.
+
+One afternoon, a local trainer mentioned something important. Certain creatures only appear during specific weather. Electric creatures come out during thunderstorms, while ice creatures appear when it snows. The icon in the corner showed the current weather and a forecast for the next three hours.
+
+Mateo had been searching for a rare electric eel for weeks. He checked the forecast and saw a lightning symbol for the following hour. He hurried to the river, waited for the storm, and watched as glowing creatures began swimming near the surface. On his second try, he caught the eel. Mateo realized that the small icon he had ignored all along had held the information he needed.
+? When do electric creatures appear? | During thunderstorms | When it snows | At sunrise | On sunny days | detail
+? What helped Mateo finally catch the eel? | Reading the weather forecast icon | Buying better equipment | Trading with a friend | Fishing all night | main-idea
+
+=== band 3 | football | Reading the Defence
+Good quarterbacks do much of their thinking before the ball is even snapped. As they walk up to the line, they study how the defence is standing. This is called reading the defence, and it can decide whether a play succeeds or fails.
+
+For example, if a safety creeps forward toward the line, he may be planning to rush the quarterback. That leaves a gap deep in the middle of the field. A smart quarterback might change the play at the last second, shouting a code word to his teammates. This is called an audible.
+
+Learning to read a defence takes practice. Young quarterbacks often watch game film with their coaches, pausing the video to point out clues. Over time, they learn to spot small signals, like a linebacker leaning one way or a cornerback lining up closer than usual. The quarterbacks who notice these details quickly often look as if they can predict the future. In reality, they are simply paying close attention to information that was right in front of them.
+? What is an audible? | Changing the play at the line with a code word | A loud cheer from the fans | A penalty for crowd noise | A short pass to the sideline | detail
+? What might a safety creeping forward suggest? | He plans to rush the quarterback | He is injured | He is changing teams | He wants a timeout | inference
+? What is the main idea of the passage? | Noticing small details helps quarterbacks decide well | Quarterbacks can predict the future | Defences usually cheat | Game film is a waste of time | main-idea
+
+=== band 3 | outdoors | The Weather Window
+Mountain guides often talk about a weather window. It is a period of time when the weather is safe enough to climb, hike, or ski in exposed areas. Outside the window, conditions such as strong wind, lightning, or heavy snow can turn a fun trip into an emergency.
+
+Before Ella's family hiked to the summit lookout, her mother checked the park's forecast board at the trailhead. It said that thunderstorms were likely after two in the afternoon. Their plan had been to reach the top at noon, eat lunch, and relax. Her mother changed the plan. They would turn around at one o'clock, no matter where they were on the trail.
+
+They reached the summit at twelve thirty, took photos, and started down at one. By two, dark clouds had piled up behind the peak. By three, thunder echoed off the cliffs. The family was already back in the forest below the tree line. A group they had passed on the way up came down later, soaked and shaken.
+? What is a weather window? | A safe period for outdoor activities | A window in a ranger station | A weather app | A type of cloud | main-idea
+? Why did Ella's mother set a turnaround time? | Storms were forecast after two | The trail was closing | Ella was tired | They wanted lunch at home | cause
+? What happened to the group they passed? | They got caught in the storm | They reached the top first | They turned back early | They got lost | detail
+
+=== band 3 | vr | Guardian Boundary
+Every VR headset has a safety feature, usually called a boundary or guardian. Before you play, you trace the edges of your clear play space. During a game, if your hands or head come close to that edge, a glowing grid appears to warn you.
+
+Nathan thought the grid was annoying. In a boxing game, it kept appearing whenever he threw a big punch. So he made his boundary larger than his actual room, hoping it would stop interrupting him.
+
+That evening, during an intense round, Nathan swung a hook and felt a sharp crack. His controller had smashed straight into the edge of his bookshelf. The controller's ring snapped, and the books toppled onto the floor. Nathan sat down, rubbing his knuckles. He realized the warning grid had never been the problem. It was showing him exactly where the danger was. He redrew his boundary carefully, moved the bookshelf, and decided to treat the grid like a real wall from then on.
+? Why did Nathan enlarge his boundary? | He found the warning grid annoying | His room got bigger | The game told him to | He moved to a new house | cause
+? What did Nathan realize after the accident? | The warning grid was useful information | The game was too difficult | Boxing games are dangerous | His bookshelf was too tall | main-idea
+
+=== band 3 | mystery | The Instruction Card
+The escape room was called "The Lost Laboratory." Five friends had sixty minutes to find a code that would unlock the final door. A small card on the table said, "Everything you need is already in this room. Read carefully."
+
+The group immediately split up. They tore open drawers, pulled books from shelves, and shook every bottle. With twenty minutes left, they had found a key, a dim flashlight, and a lot of nothing. Frustrated, Sofia sat at the table and picked up the instruction card again. On the back, in tiny print, were four words: "Check the periodic table."
+
+A poster of the periodic table hung on the wall, but nobody had looked at it closely. Under the flashlight's dim beam, four elements glowed faintly. Their numbers formed the code. The friends unlocked the door with less than two minutes to spare. On the way out, the staff member smiled and said most teams never turn the card over.
+? Where was the most important clue? | On the back of the instruction card | Inside a desk drawer | Under a bottle | Painted on the door | detail
+? What does the staff member's comment suggest? | Many teams overlook written clues | The room is too easy | The card is brand new | Most teams cheat | inference
+
+=== band 3 | science | How Noise-Cancelling Works
+Noise-cancelling headphones seem almost magical. You put them on in a loud bus, and suddenly the rumble of the engine nearly disappears. But the trick is based on simple science about sound waves.
+
+Sound travels through the air as waves of pressure, with high points and low points. Tiny microphones on the outside of the headphones listen to the noise around you. A small computer chip then creates a new sound wave that is the exact opposite of the noise. Where the noise has a high point, the new wave has a low point.
+
+When these two waves meet inside your ear, they cancel each other out. This works best for steady sounds, like engines or air conditioners. Sudden, changing sounds, such as voices or a dog barking, are harder to cancel completely. That is why you can often still hear someone talking to you, even while the hum of the bus has faded away.
+? How do the headphones cancel noise? | They create an opposite sound wave | They block all air | They play loud music | They plug your ears | main-idea
+? Which sounds are hardest to cancel? | Sudden, changing sounds like voices | Steady engine hums | Air conditioners | The rumble of a bus | detail

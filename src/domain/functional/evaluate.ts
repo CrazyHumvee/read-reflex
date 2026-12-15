@@ -19,11 +19,17 @@ export interface ActionResult {
 export const EMPTY_PROGRESS: FunctionalProgress = { completedSteps: [] };
 
 function candidateSteps(task: FunctionalTask, progress: FunctionalProgress): number[] {
+  const remaining = task.requiredSequence.map((_, index) => index).filter((index) => !progress.completedSteps.includes(index));
+  if (task.requiredSequence.some((step) => step.group !== undefined)) {
+    const groupOf = (index: number) => task.requiredSequence[index].group ?? 0;
+    const lowest = Math.min(...remaining.map(groupOf));
+    return remaining.filter((index) => groupOf(index) === lowest);
+  }
   if (task.orderMatters) {
     const next = progress.completedSteps.length;
     return next < task.requiredSequence.length ? [next] : [];
   }
-  return task.requiredSequence.map((_, index) => index).filter((index) => !progress.completedSteps.includes(index));
+  return remaining;
 }
 
 export function isTaskComplete(task: FunctionalTask, progress: FunctionalProgress): boolean {
